@@ -1,0 +1,1432 @@
+Customer_ID,Booking_Frequency,Avg_Spending,Preferred_Service,Review_Text,Last_Activity
+1001,0.1176,0.231,Swedish Massage,"The booking process was smooth, session was standard.",2023-10-30
+1001,0.1765,0.315,Swedish Massage,Loved it! Will definitely book again.,2024-02-13
+1001,0.1176,0.3271,Swedish Massage,A luxury experience without the spa markup.,2023-11-17
+1001,0.1765,0.2598,Swedish Massage,My go-to for self-care. Consistently excellent.,2023-12-05
+1001,0.2353,0.2667,Swedish Massage,Perfect way to unwind after a long work week.,2023-07-21
+1002,0.0588,0.2796,Aromatherapy Massage,Such a calming and rejuvenating experience.,2023-06-21
+1002,0.0,0.2598,Hot Stone Massage,Service was adequate but room was a bit cold.,2023-07-23
+1002,0.0588,0.253,Couples Massage,Service was adequate but room was a bit cold.,2023-07-05
+1002,0.0,0.2598,Hot Stone Massage,Therapist was late and seemed rushed.,2023-07-20
+1003,0.0,0.2886,Hot Stone Massage,Service was adequate but room was a bit cold.,2024-02-25
+1003,0.1176,0.3149,Hot Stone Massage,Perfect way to unwind after a long work week.,2024-02-26
+1003,0.1176,0.2598,Couples Massage,My skin has never looked better after the facial.,2023-07-23
+1003,0.1176,0.2413,Hot Stone Massage,"My therapist was amazing, very professional.",2023-06-15
+1003,0.2941,0.2222,Hot Stone Massage,Such a calming and rejuvenating experience.,2023-06-09
+1003,0.3529,0.3223,Hot Stone Massage,"Wonderful therapist, very knowledgeable.",2023-11-10
+1003,0.3529,0.3253,Aromatherapy Massage,Would not book again at this price.,2024-02-16
+1003,0.1765,0.3477,Hot Stone Massage,My go-to for self-care. Consistently excellent.,2023-12-18
+1003,0.2941,0.2598,Couples Massage,My skin has never looked better after the facial.,2023-07-03
+1004,0.0,0.076,Anti-Aging Facial,The convenience of in-home service is unbeatable.,2024-01-13
+1004,0.1176,0.0898,Swedish Massage,Decent service but I've had better.,2024-03-09
+1005,0.1765,0.0854,Reiki Healing,Booking was seamless and the session was perfect.,2024-01-17
+1005,0.3529,0.1335,Reiki Healing,Average experience overall.,2024-01-17
+1006,0.1176,0.1792,Meditation & Breathwork,Solid but didn't feel the wow factor.,2024-03-15
+1006,0.0588,0.1876,Ayurvedic Treatment,Expected more based on the description.,2024-03-12
+1006,0.0,0.2842,Ayurvedic Treatment,"Wonderful therapist, very knowledgeable.",2024-03-15
+1007,0.5294,0.613,Sports Massage,Incredible experience from booking to finish.,2024-01-19
+1007,0.4118,0.5797,Aromatherapy Massage,The pressure was too light even after I asked for more.,2024-01-20
+1007,0.5294,0.4855,Hot Stone Massage,"Felt so relaxed afterwards, slept like a baby.",2023-09-04
+1007,0.5882,0.544,Hot Stone Massage,Loved it! Will definitely book again.,2024-03-15
+1007,0.5294,0.4924,Hot Stone Massage,"My therapist was amazing, very professional.",2023-09-21
+1007,0.3529,0.4352,Hot Stone Massage,Service was adequate but room was a bit cold.,2023-08-20
+1007,0.5882,0.637,Hot Stone Massage,"Wonderful therapist, very knowledgeable.",2024-03-15
+1008,0.0,0.2061,Classic Facial,The pressure was too light even after I asked for more.,2024-02-10
+1008,0.1176,0.2598,Acne Treatment Facial,"My therapist was amazing, very professional.",2023-09-06
+1008,0.0,0.2012,Meditation & Breathwork,Therapist was late and seemed rushed.,2023-09-05
+1008,0.0588,0.1396,Acne Treatment Facial,Booking was seamless and the session was perfect.,2023-12-04
+1008,0.0,0.1648,Acne Treatment Facial,Would not book again at this price.,2024-03-15
+1008,0.1765,0.1426,Sound Bath Therapy,Too expensive for what you get.,2023-10-07
+1009,0.4706,0.233,Aromatherapy Massage,Highly recommend to anyone needing stress relief.,2024-02-07
+1009,0.2941,0.2195,Hot Stone Massage,Expected more based on the description.,2023-06-02
+1009,0.2941,0.3533,Couples Massage,Disappointing compared to my usual spa.,2024-03-15
+1009,0.3529,0.2364,Hot Stone Massage,"The booking process was smooth, session was standard.",2023-10-25
+1009,0.3529,0.3093,Couples Massage,The convenience of in-home service is unbeatable.,2023-08-14
+1009,0.1765,0.2898,Aromatherapy Massage,Felt a bit impersonal for an in-home service.,2023-11-10
+1009,0.1176,0.2972,Aromatherapy Massage,Met expectations but didn't exceed them.,2023-11-16
+1010,0.2941,0.2991,Sports Massage,"The session was fine, therapist was punctual.",2023-06-22
+1010,0.2941,0.2764,Sports Massage,The therapist really listened to my needs.,2024-02-19
+1010,0.3529,0.3474,Sports Massage,Decent service but I've had better.,2024-01-12
+1010,0.4706,0.2959,Sports Massage,Met expectations but didn't exceed them.,2023-10-25
+1010,0.4706,0.3365,Sports Massage,"Five stars, no complaints at all.",2024-03-15
+1010,0.2941,0.35,Sports Massage,My go-to for self-care. Consistently excellent.,2023-11-28
+1010,0.4118,0.3366,Prenatal Massage,My go-to for self-care. Consistently excellent.,2023-12-05
+1010,0.2353,0.3881,Sports Massage,Good but not sure I'd pay full price again.,2023-11-08
+1010,0.1176,0.2898,Sports Massage,Disappointing compared to my usual spa.,2023-10-06
+1010,0.4706,0.3,Sports Massage,Highly recommend to anyone needing stress relief.,2023-11-21
+1010,0.2941,0.2495,Hot Stone Massage,Perfect way to unwind after a long work week.,2024-03-14
+1011,0.3529,0.2742,Hot Stone Massage,Perfect way to unwind after a long work week.,2024-02-01
+1011,0.4118,0.2006,Hot Stone Massage,Incredible experience from booking to finish.,2023-11-17
+1011,0.2941,0.2645,Sports Massage,"The booking process was smooth, session was standard.",2023-06-13
+1011,0.2941,0.1611,Hot Stone Massage,Incredible experience from booking to finish.,2023-07-06
+1011,0.4118,0.263,Hot Stone Massage,"My therapist was amazing, very professional.",2023-10-20
+1011,0.3529,0.276,Hot Stone Massage,Too expensive for what you get.,2024-03-15
+1011,0.2941,0.2028,Hot Stone Massage,My go-to for self-care. Consistently excellent.,2023-07-21
+1011,0.1765,0.2157,Deep Tissue Massage,Not worth the premium price point.,2023-08-02
+1011,0.2941,0.2598,Lymphatic Drainage,Such a calming and rejuvenating experience.,2023-11-27
+1011,0.1765,0.155,Prenatal Massage,Average experience overall.,2024-02-26
+1012,0.0588,0.1024,Sound Bath Therapy,Would not book again at this price.,2024-02-17
+1012,0.1765,0.0795,Sound Bath Therapy,Solid but didn't feel the wow factor.,2023-07-17
+1012,0.0588,0.1472,Sound Bath Therapy,Not worth the premium price point.,2024-03-01
+1012,0.0588,0.12,Sound Bath Therapy,Booking was confusing and support was slow to respond.,2024-01-15
+1012,0.0588,0.0933,Sound Bath Therapy,Expected more based on the description.,2023-10-07
+1013,0.2941,0.051,Sound Bath Therapy,Perfect way to unwind after a long work week.,2024-02-02
+1013,0.1765,0.032,Sound Bath Therapy,Expected more based on the description.,2023-11-01
+1013,0.2353,0.0904,Infrared Sauna Session,"Wonderful therapist, very knowledgeable.",2023-07-09
+1014,0.1765,0.2116,Body Scrub & Wrap,Best massage I've ever had. Worth every dollar.,2023-09-04
+1014,0.1765,0.242,Sound Bath Therapy,Average experience overall.,2024-03-06
+1014,0.2353,0.2536,Stretching & Mobility Session,"The session was fine, therapist was punctual.",2024-02-13
+1014,0.2941,0.1325,Stretching & Mobility Session,Didn't feel much difference afterwards.,2023-10-30
+1014,0.2353,0.2184,Reflexology,Highly recommend to anyone needing stress relief.,2023-11-10
+1014,0.4706,0.2139,Stretching & Mobility Session,Service was adequate but room was a bit cold.,2023-09-09
+1014,0.1765,0.2116,Stretching & Mobility Session,"The session was fine, therapist was punctual.",2023-08-04
+1014,0.1765,0.2558,Body Scrub & Wrap,Average experience overall.,2024-02-19
+1014,0.2353,0.1799,Reflexology,"The session was fine, therapist was punctual.",2023-08-29
+1014,0.1765,0.1739,Stretching & Mobility Session,Decent service but I've had better.,2023-09-22
+1015,0.0,0.2598,Float Tank Session,Would not book again at this price.,2023-11-11
+1015,0.2941,0.3094,Float Tank Session,Loved it! Will definitely book again.,2023-11-24
+1015,0.1176,0.3492,Float Tank Session,"Felt so relaxed afterwards, slept like a baby.",2023-12-07
+1015,0.3529,0.3879,Float Tank Session,"The booking process was smooth, session was standard.",2024-02-23
+1016,0.1176,0.2867,Float Tank Session,Booking was confusing and support was slow to respond.,2024-01-03
+1016,0.5294,0.2765,Corporate Wellness Session,My skin has never looked better after the facial.,2023-12-04
+1016,0.1176,0.2375,Corporate Wellness Session,Average experience overall.,2024-03-10
+1016,0.2353,0.3882,Corporate Wellness Session,"The session was fine, therapist was punctual.",2023-07-22
+1016,0.0588,0.3214,Corporate Wellness Session,"The booking process was smooth, session was standard.",2023-09-07
+1016,0.1765,0.3266,Corporate Wellness Session,Great value for a premium wellness service.,2023-07-23
+1016,0.1765,0.3601,Corporate Wellness Session,Solid but didn't feel the wow factor.,2024-01-09
+1016,0.1176,0.2598,Corporate Wellness Session,I've tried several services and loved them all.,2024-03-15
+1016,0.0588,0.3772,Corporate Wellness Session,Too expensive for what you get.,2023-08-15
+1017,0.2353,0.3523,Corporate Wellness Session,"Five stars, no complaints at all.",2023-10-19
+1017,0.3529,0.3846,Corporate Wellness Session,I've tried several services and loved them all.,2023-12-11
+1017,0.2353,0.3516,Wellness Package,Perfect way to unwind after a long work week.,2023-11-12
+1017,0.4118,0.3871,Corporate Wellness Session,Such a calming and rejuvenating experience.,2023-10-23
+1017,0.2941,0.554,Corporate Wellness Session,Met expectations but didn't exceed them.,2024-01-03
+1018,0.3529,0.2598,Stretching & Mobility Session,Great value for a premium wellness service.,2023-07-28
+1018,0.3529,0.4163,Stretching & Mobility Session,Booking was confusing and support was slow to respond.,2023-06-01
+1018,0.2941,0.4042,Stretching & Mobility Session,Loved it! Will definitely book again.,2023-09-25
+1018,0.1765,0.2598,Classic Facial,"The session was fine, therapist was punctual.",2023-08-19
+1018,0.4706,0.3734,Stretching & Mobility Session,"Wonderful therapist, very knowledgeable.",2023-12-20
+1018,0.4706,0.4521,Stretching & Mobility Session,A luxury experience without the spa markup.,2023-07-17
+1018,0.2353,0.3939,Body Scrub & Wrap,Therapist was late and seemed rushed.,2024-03-15
+1018,0.5294,0.3265,Meditation & Breathwork,Highly recommend to anyone needing stress relief.,2023-06-12
+1019,0.1765,0.4781,Reflexology,A luxury experience without the spa markup.,2024-03-15
+1019,0.5294,0.3728,Reflexology,I've tried several services and loved them all.,2023-11-25
+1019,0.8824,0.3953,Reflexology,Solid but didn't feel the wow factor.,2023-07-11
+1019,0.6471,0.3939,Reflexology,Would not book again at this price.,2023-12-18
+1019,0.5882,0.4741,Lymphatic Drainage,My skin has never looked better after the facial.,2023-07-05
+1019,0.1765,0.5255,Body Scrub & Wrap,"Wonderful therapist, very knowledgeable.",2023-08-21
+1019,0.7647,0.4305,Stretching & Mobility Session,Highly recommend to anyone needing stress relief.,2023-06-10
+1020,0.1765,0.3617,Sports Massage,Average experience overall.,2023-08-04
+1020,0.5294,0.3759,Deep Tissue Massage,The aromatherapy oils they used were divine.,2024-03-09
+1020,0.7647,0.2598,Prenatal Massage,Loved it! Will definitely book again.,2023-09-06
+1020,0.5882,0.4829,Sports Massage,The aromatherapy oils they used were divine.,2024-02-14
+1020,0.7059,0.3192,Sports Massage,"Felt so relaxed afterwards, slept like a baby.",2023-06-01
+1022,0.4118,0.521,Lymphatic Drainage,Left feeling like a completely new person.,2024-01-08
+1022,0.3529,0.5802,Hydrating Facial,The convenience of in-home service is unbeatable.,2023-12-24
+1022,0.7647,0.5783,Lymphatic Drainage,Incredible experience from booking to finish.,2023-08-05
+1022,0.5294,0.4671,Lymphatic Drainage,Solid but didn't feel the wow factor.,2023-09-06
+1022,0.3529,0.5404,Lymphatic Drainage,The therapist really listened to my needs.,2024-02-04
+1022,0.4706,0.509,Lymphatic Drainage,The convenience of in-home service is unbeatable.,2023-06-30
+1022,0.4118,0.6284,Lymphatic Drainage,"My therapist was amazing, very professional.",2024-03-15
+1022,0.4706,0.4663,Lymphatic Drainage,Average experience overall.,2023-09-19
+1022,0.2941,0.4103,Lymphatic Drainage,My go-to for self-care. Consistently excellent.,2023-11-30
+1022,0.6471,0.2598,Body Scrub & Wrap,Great value for a premium wellness service.,2023-12-01
+1023,0.0588,0.3076,Infrared Sauna Session,"Not bad for a first try, might come back.",2023-07-21
+1024,0.0,0.2598,Anti-Aging Facial,The convenience of in-home service is unbeatable.,2023-08-17
+1024,0.0,0.0513,Anti-Aging Facial,Booking was seamless and the session was perfect.,2024-01-25
+1024,0.0,0.0683,Anti-Aging Facial,"The booking process was smooth, session was standard.",2023-06-08
+1024,0.0,0.0723,Anti-Aging Facial,Met expectations but didn't exceed them.,2023-06-14
+1024,0.0,0.0506,Anti-Aging Facial,Expected more based on the description.,2023-11-01
+1024,0.0,0.0094,Anti-Aging Facial,The pressure was too light even after I asked for more.,2023-06-07
+1024,0.0,0.0555,Anti-Aging Facial,Expected more based on the description.,2024-02-29
+1025,0.2353,0.2197,Lymphatic Drainage,"Wonderful therapist, very knowledgeable.",2023-06-28
+1025,0.0,0.1268,Stretching & Mobility Session,Therapist was late and seemed rushed.,2023-10-04
+1025,0.0588,0.1397,Stretching & Mobility Session,Service was adequate but room was a bit cold.,2023-10-23
+1025,0.0,0.2598,Sound Bath Therapy,"Not bad for a first try, might come back.",2024-01-19
+1025,0.1176,0.1887,Stretching & Mobility Session,"Felt so relaxed afterwards, slept like a baby.",2023-09-19
+1025,0.1765,0.1998,Reflexology,"The booking process was smooth, session was standard.",2024-01-22
+1025,0.3529,0.1407,Stretching & Mobility Session,Left feeling like a completely new person.,2023-09-09
+1025,0.2353,0.1712,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2024-01-15
+1025,0.3529,0.2451,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2023-10-28
+1026,0.1176,0.0805,Meditation & Breathwork,Decent service but I've had better.,2023-10-12
+1026,0.0588,0.1721,Sound Bath Therapy,Therapist was late and seemed rushed.,2023-09-02
+1026,0.1176,0.0891,Sound Bath Therapy,Incredible experience from booking to finish.,2023-12-20
+1026,0.0588,0.1305,Sound Bath Therapy,Disappointing compared to my usual spa.,2023-11-20
+1026,0.0,0.1509,Cupping Therapy,My go-to for self-care. Consistently excellent.,2024-03-01
+1026,0.0,0.092,Sound Bath Therapy,A luxury experience without the spa markup.,2023-06-20
+1026,0.0588,0.0965,Anti-Aging Facial,Booking was confusing and support was slow to respond.,2023-07-08
+1026,0.1176,0.1676,Sound Bath Therapy,Solid but didn't feel the wow factor.,2023-11-25
+1026,0.0,0.1183,Cupping Therapy,"The booking process was smooth, session was standard.",2024-02-16
+1026,0.0,0.2598,Sound Bath Therapy,Not worth the premium price point.,2023-09-09
+1027,0.0588,0.0358,Classic Facial,Solid but didn't feel the wow factor.,2023-09-02
+1027,0.0588,0.0212,Anti-Aging Facial,The pressure was too light even after I asked for more.,2024-03-15
+1027,0.0588,0.2598,Ayurvedic Treatment,Incredible experience from booking to finish.,2024-01-15
+1027,0.0,0.0209,Anti-Aging Facial,Didn't feel much difference afterwards.,2024-03-15
+1027,0.0,0.0651,Anti-Aging Facial,Expected more based on the description.,2023-08-17
+1028,0.0,0.2433,Reiki Healing,Best massage I've ever had. Worth every dollar.,2023-06-23
+1028,0.2353,0.2398,Body Scrub & Wrap,Decent service but I've had better.,2023-09-12
+1028,0.0,0.2197,Lymphatic Drainage,Too expensive for what you get.,2023-07-09
+1028,0.1765,0.2019,Lymphatic Drainage,Average experience overall.,2023-07-12
+1028,0.1765,0.2055,Lymphatic Drainage,My skin has never looked better after the facial.,2023-06-15
+1028,0.1176,0.2074,Body Scrub & Wrap,Perfect way to unwind after a long work week.,2023-09-05
+1029,0.1765,0.2748,Lymphatic Drainage,Average experience overall.,2023-09-26
+1029,0.2941,0.3149,Lymphatic Drainage,Expected more based on the description.,2023-11-06
+1029,0.1765,0.311,Lymphatic Drainage,Average experience overall.,2024-02-16
+1030,0.1765,0.2761,Reflexology,Would not book again at this price.,2024-03-09
+1030,0.0,0.3256,Stretching & Mobility Session,Perfect way to unwind after a long work week.,2023-06-23
+1030,0.0588,0.2482,Body Scrub & Wrap,"It was okay, nothing special.",2024-01-04
+1030,0.4118,0.2676,Stretching & Mobility Session,"Wonderful therapist, very knowledgeable.",2023-09-19
+1030,0.1765,0.2893,Stretching & Mobility Session,The therapist really listened to my needs.,2023-11-18
+1030,0.3529,0.2598,Stretching & Mobility Session,Highly recommend to anyone needing stress relief.,2023-10-05
+1030,0.2353,0.2001,Stretching & Mobility Session,"Five stars, no complaints at all.",2023-08-31
+1030,0.0588,0.2346,Anti-Aging Facial,Would not book again at this price.,2023-11-29
+1030,0.4706,0.2598,Stretching & Mobility Session,Booking was confusing and support was slow to respond.,2023-10-27
+1031,0.1765,0.2598,Corporate Wellness Session,Perfect way to unwind after a long work week.,2023-08-02
+1031,0.0,0.1797,Corporate Wellness Session,Service was adequate but room was a bit cold.,2023-06-17
+1031,0.0,0.2022,Corporate Wellness Session,Loved it! Will definitely book again.,2024-02-06
+1031,0.0588,0.144,Anti-Aging Facial,Solid but didn't feel the wow factor.,2023-12-15
+1031,0.0,0.1301,Wellness Package,"My therapist was amazing, very professional.",2023-11-08
+1031,0.2941,0.1729,Corporate Wellness Session,"Felt so relaxed afterwards, slept like a baby.",2023-11-03
+1031,0.2353,0.1534,Corporate Wellness Session,Great value for a premium wellness service.,2023-07-19
+1031,0.1765,0.1489,Corporate Wellness Session,Disappointing compared to my usual spa.,2023-12-06
+1032,0.0,0.2068,Hot Stone Massage,"Five stars, no complaints at all.",2024-03-12
+1032,0.0,0.1995,Deep Tissue Massage,"The session was fine, therapist was punctual.",2023-06-19
+1032,0.0588,0.1086,Sports Massage,The pressure was too light even after I asked for more.,2023-12-11
+1032,0.2941,0.1639,Deep Tissue Massage,"Felt so relaxed afterwards, slept like a baby.",2023-09-21
+1032,0.0,0.1481,Deep Tissue Massage,Met expectations but didn't exceed them.,2024-02-19
+1032,0.0,0.2163,Deep Tissue Massage,Felt a bit impersonal for an in-home service.,2024-03-14
+1033,0.3529,0.1992,Reflexology,"It was okay, nothing special.",2023-07-24
+1033,0.1765,0.2118,Reflexology,My skin has never looked better after the facial.,2024-01-15
+1033,0.4118,0.3081,Reflexology,Booking was seamless and the session was perfect.,2024-03-14
+1033,0.2941,0.2883,Reflexology,Too expensive for what you get.,2023-11-12
+1033,0.3529,0.2095,Reflexology,Great value for a premium wellness service.,2023-11-08
+1034,0.1765,0.0517,Classic Facial,Therapist was late and seemed rushed.,2023-08-21
+1034,0.0,0.0694,Classic Facial,"Wonderful therapist, very knowledgeable.",2024-01-20
+1034,0.1765,0.0646,Hydrating Facial,A luxury experience without the spa markup.,2023-12-12
+1034,0.1176,0.048,Classic Facial,Decent service but I've had better.,2024-02-11
+1035,0.2353,0.2598,Reiki Healing,Service was adequate but room was a bit cold.,2024-01-01
+1035,0.2353,0.2539,Reiki Healing,Service was adequate but room was a bit cold.,2023-12-26
+1035,0.4118,0.2101,Infrared Sauna Session,Decent service but I've had better.,2024-01-23
+1036,0.1176,0.1136,Sound Bath Therapy,Disappointing compared to my usual spa.,2023-06-29
+1036,0.1765,0.1454,Sound Bath Therapy,The therapist really listened to my needs.,2023-08-15
+1036,0.1765,0.1222,Meditation & Breathwork,The aromatherapy oils they used were divine.,2023-11-20
+1037,0.2941,0.3982,Couples Massage,A luxury experience without the spa markup.,2023-10-27
+1038,0.1765,0.5065,Corporate Wellness Session,Average experience overall.,2024-01-13
+1038,0.4118,0.5587,Wellness Package,Great value for a premium wellness service.,2024-02-05
+1038,0.5294,0.4323,Corporate Wellness Session,Loved it! Will definitely book again.,2023-12-18
+1038,0.2353,0.6389,Corporate Wellness Session,Great value for a premium wellness service.,2023-08-12
+1038,0.4118,0.4446,Corporate Wellness Session,"Five stars, no complaints at all.",2023-09-12
+1038,0.6471,0.545,Corporate Wellness Session,"Wonderful therapist, very knowledgeable.",2023-07-09
+1038,0.4118,0.4448,Hot Stone Massage,Perfect way to unwind after a long work week.,2023-06-17
+1038,0.3529,0.6889,Corporate Wellness Session,A luxury experience without the spa markup.,2023-06-12
+1038,0.4706,0.2598,Corporate Wellness Session,Left feeling like a completely new person.,2024-03-15
+1038,0.1765,0.6355,Corporate Wellness Session,The therapist really listened to my needs.,2023-12-15
+1039,0.8235,1.0,Corporate Wellness Session,"My therapist was amazing, very professional.",2024-03-08
+1039,0.8235,0.7437,Corporate Wellness Session,Highly recommend to anyone needing stress relief.,2023-11-23
+1039,0.7059,0.2598,Wellness Package,I've tried several services and loved them all.,2024-01-01
+1039,0.9412,0.9269,Corporate Wellness Session,My skin has never looked better after the facial.,2023-09-11
+1039,0.4706,0.6389,Wellness Package,"My therapist was amazing, very professional.",2023-11-06
+1039,0.7059,0.7634,Corporate Wellness Session,Best massage I've ever had. Worth every dollar.,2024-03-15
+1039,0.1765,0.8893,Corporate Wellness Session,Great value for a premium wellness service.,2023-11-30
+1039,0.9412,0.7785,Corporate Wellness Session,A luxury experience without the spa markup.,2023-06-04
+1039,0.8235,0.2598,Corporate Wellness Session,"Five stars, no complaints at all.",2023-12-27
+1039,0.9412,0.8224,Corporate Wellness Session,"The session was fine, therapist was punctual.",2024-01-13
+1040,0.4706,0.6508,Corporate Wellness Session,The convenience of in-home service is unbeatable.,2024-01-13
+1040,0.1765,0.2598,Wellness Package,Left feeling like a completely new person.,2024-01-22
+1041,0.7059,0.2598,Couples Massage,Didn't feel much difference afterwards.,2023-08-04
+1041,0.1765,0.5706,Couples Massage,Highly recommend to anyone needing stress relief.,2023-11-05
+1041,0.7647,0.569,Couples Massage,The aromatherapy oils they used were divine.,2023-10-18
+1041,0.8235,0.577,Couples Massage,Met expectations but didn't exceed them.,2023-06-11
+1041,0.1765,0.7802,Corporate Wellness Session,Best massage I've ever had. Worth every dollar.,2024-01-12
+1042,0.1176,0.253,Meditation & Breathwork,Booking was seamless and the session was perfect.,2023-09-15
+1042,0.0,0.1626,Meditation & Breathwork,Average experience overall.,2024-01-04
+1042,0.1176,0.1435,Meditation & Breathwork,Therapist was late and seemed rushed.,2024-01-01
+1042,0.1765,0.2592,Sound Bath Therapy,Too expensive for what you get.,2023-09-07
+1043,0.1176,0.2569,Body Scrub & Wrap,Would not book again at this price.,2023-11-07
+1043,0.2353,0.215,Stretching & Mobility Session,The pressure was too light even after I asked for more.,2024-02-24
+1043,0.4706,0.2598,Reflexology,Booking was seamless and the session was perfect.,2023-09-06
+1044,0.2353,0.2144,Couples Massage,A luxury experience without the spa markup.,2024-03-15
+1044,0.2941,0.199,Couples Massage,Service was adequate but room was a bit cold.,2024-01-12
+1044,0.0,0.2598,Couples Massage,Great value for a premium wellness service.,2023-11-23
+1044,0.0588,0.2598,Couples Massage,Felt a bit impersonal for an in-home service.,2023-07-07
+1044,0.0588,0.1361,Hot Stone Massage,Expected more based on the description.,2023-08-20
+1044,0.1765,0.1722,Couples Massage,Such a calming and rejuvenating experience.,2023-07-10
+1044,0.2353,0.192,Prenatal Massage,Disappointing compared to my usual spa.,2024-01-23
+1045,0.3529,0.5336,Reflexology,The aromatherapy oils they used were divine.,2023-07-15
+1045,0.4118,0.4977,Stretching & Mobility Session,Didn't feel much difference afterwards.,2023-11-17
+1045,0.2353,0.3589,Stretching & Mobility Session,Decent service but I've had better.,2023-10-11
+1045,0.2941,0.341,Stretching & Mobility Session,The convenience of in-home service is unbeatable.,2023-11-05
+1045,0.1765,0.5472,Stretching & Mobility Session,A luxury experience without the spa markup.,2023-08-21
+1045,0.3529,0.5259,Stretching & Mobility Session,My skin has never looked better after the facial.,2024-01-10
+1045,0.1765,0.5642,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2023-12-05
+1045,0.4706,0.3642,Reflexology,Met expectations but didn't exceed them.,2023-07-30
+1045,0.1765,0.2598,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2023-07-07
+1046,0.0,0.2455,Hydrating Facial,Expected more based on the description.,2023-12-10
+1046,0.0,0.1307,Hydrating Facial,"Not bad for a first try, might come back.",2023-09-28
+1047,0.0,0.2207,Lymphatic Drainage,Left feeling like a completely new person.,2023-06-07
+1047,0.0,0.1322,Acne Treatment Facial,Decent service but I've had better.,2023-07-03
+1047,0.1765,0.1656,Acne Treatment Facial,"Felt so relaxed afterwards, slept like a baby.",2023-07-28
+1047,0.0,0.1239,Anti-Aging Facial,The aromatherapy oils they used were divine.,2024-03-15
+1047,0.1765,0.2527,Acne Treatment Facial,Decent service but I've had better.,2023-07-09
+1047,0.0,0.1919,Acne Treatment Facial,Incredible experience from booking to finish.,2024-03-15
+1047,0.1176,0.2135,Classic Facial,"The session was fine, therapist was punctual.",2023-06-27
+1047,0.1176,0.236,Acne Treatment Facial,I've tried several services and loved them all.,2024-01-22
+1047,0.0,0.1278,Acne Treatment Facial,"It was okay, nothing special.",2023-08-23
+1047,0.0,0.1752,Hydrating Facial,Met expectations but didn't exceed them.,2024-02-12
+1047,0.0588,0.1652,Acne Treatment Facial,Good but not sure I'd pay full price again.,2023-11-10
+1048,0.3529,0.4357,Lymphatic Drainage,Expected more based on the description.,2023-06-08
+1048,0.1765,0.3978,Body Scrub & Wrap,"Felt so relaxed afterwards, slept like a baby.",2023-11-21
+1048,0.2941,0.3384,Stretching & Mobility Session,Would not book again at this price.,2024-01-08
+1048,0.3529,0.2721,Lymphatic Drainage,Highly recommend to anyone needing stress relief.,2024-01-14
+1048,0.2353,0.3569,Body Scrub & Wrap,"My therapist was amazing, very professional.",2023-12-31
+1048,0.4118,0.3615,Body Scrub & Wrap,Great value for a premium wellness service.,2023-08-03
+1048,0.2353,0.3371,Body Scrub & Wrap,"My therapist was amazing, very professional.",2023-08-11
+1048,0.2353,0.3389,Lymphatic Drainage,Great value for a premium wellness service.,2023-09-03
+1048,0.5294,0.3884,Sports Massage,The aromatherapy oils they used were divine.,2023-06-11
+1048,0.3529,0.3832,Body Scrub & Wrap,Perfect way to unwind after a long work week.,2024-02-22
+1049,0.1765,0.1246,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-08-19
+1049,0.0588,0.1156,Lymphatic Drainage,Met expectations but didn't exceed them.,2024-01-28
+1049,0.0,0.0999,Lymphatic Drainage,"Five stars, no complaints at all.",2023-06-02
+1049,0.1176,0.1209,Reflexology,Great value for a premium wellness service.,2023-09-11
+1049,0.2941,0.0804,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-08-29
+1049,0.0588,0.1366,Stretching & Mobility Session,Best massage I've ever had. Worth every dollar.,2023-10-01
+1049,0.2353,0.1549,Lymphatic Drainage,"Five stars, no complaints at all.",2023-11-25
+1050,0.4706,0.3649,Sports Massage,"Felt so relaxed afterwards, slept like a baby.",2023-06-22
+1050,0.3529,0.3257,Deep Tissue Massage,Left feeling like a completely new person.,2023-06-03
+1050,0.1765,0.2598,Deep Tissue Massage,Average experience overall.,2023-06-12
+1050,0.0588,0.2872,Sports Massage,Would not book again at this price.,2023-06-25
+1050,0.0588,0.4045,Deep Tissue Massage,Best massage I've ever had. Worth every dollar.,2023-09-27
+1050,0.1176,0.3222,Deep Tissue Massage,Would not book again at this price.,2024-03-14
+1050,0.4118,0.3344,Hot Stone Massage,Decent service but I've had better.,2024-03-15
+1051,0.1176,0.1529,Ayurvedic Treatment,Service was adequate but room was a bit cold.,2023-07-05
+1051,0.0,0.1556,Reflexology,The aromatherapy oils they used were divine.,2023-12-30
+1051,0.0588,0.2219,Reflexology,Service was adequate but room was a bit cold.,2024-03-15
+1051,0.0,0.1824,Reflexology,Didn't feel much difference afterwards.,2023-06-20
+1051,0.0,0.1928,Stretching & Mobility Session,"Not bad for a first try, might come back.",2023-07-20
+1051,0.0,0.2402,Reflexology,"The booking process was smooth, session was standard.",2023-09-25
+1051,0.3529,0.1785,Reflexology,Disappointing compared to my usual spa.,2024-01-14
+1051,0.0588,0.2598,Stretching & Mobility Session,"It was okay, nothing special.",2024-01-29
+1051,0.1765,0.2043,Reflexology,My skin has never looked better after the facial.,2024-02-01
+1051,0.0,0.2598,Reflexology,Expected more based on the description.,2023-06-21
+1051,0.0,0.2227,Lymphatic Drainage,The therapist really listened to my needs.,2024-03-08
+1051,0.1176,0.2598,Body Scrub & Wrap,A luxury experience without the spa markup.,2023-07-11
+1052,0.0,0.2148,Meditation & Breathwork,"Wonderful therapist, very knowledgeable.",2023-08-23
+1052,0.0,0.2166,Reiki Healing,"Wonderful therapist, very knowledgeable.",2023-06-28
+1052,0.0,0.1712,Reiki Healing,Solid but didn't feel the wow factor.,2024-01-15
+1052,0.2353,0.2677,Reiki Healing,"My therapist was amazing, very professional.",2024-03-13
+1052,0.0,0.1682,Reiki Healing,Solid but didn't feel the wow factor.,2024-03-15
+1052,0.0,0.2199,Sound Bath Therapy,Didn't feel much difference afterwards.,2024-03-10
+1053,0.0588,0.1858,Hydrating Facial,Average experience overall.,2023-09-28
+1053,0.1176,0.1885,Hydrating Facial,"My therapist was amazing, very professional.",2023-09-16
+1053,0.1765,0.1579,Hydrating Facial,Met expectations but didn't exceed them.,2023-10-08
+1054,0.0,0.0899,Ayurvedic Treatment,"It was okay, nothing special.",2023-11-25
+1054,0.2353,0.0774,Ayurvedic Treatment,Booking was seamless and the session was perfect.,2023-10-29
+1054,0.2941,0.0491,Cryotherapy,A luxury experience without the spa markup.,2024-01-20
+1054,0.0,0.1128,Cryotherapy,Booking was confusing and support was slow to respond.,2023-06-08
+1054,0.1765,0.1343,Ayurvedic Treatment,"Five stars, no complaints at all.",2023-06-05
+1055,0.7647,0.5874,Couples Massage,Best massage I've ever had. Worth every dollar.,2023-08-15
+1055,0.8235,0.7021,Couples Massage,Felt a bit impersonal for an in-home service.,2024-01-06
+1055,0.9412,0.5601,Couples Massage,Booking was confusing and support was slow to respond.,2024-03-15
+1055,0.7059,0.2598,Couples Massage,Disappointing compared to my usual spa.,2023-11-23
+1056,0.3529,0.3455,Classic Facial,Left feeling like a completely new person.,2023-08-21
+1056,0.1765,0.4592,Acne Treatment Facial,Service was adequate but room was a bit cold.,2024-03-05
+1056,0.4118,0.3536,Acne Treatment Facial,Such a calming and rejuvenating experience.,2024-03-15
+1056,0.1176,0.3706,Stretching & Mobility Session,Too expensive for what you get.,2024-01-10
+1057,0.1765,0.0588,Body Scrub & Wrap,Met expectations but didn't exceed them.,2024-02-20
+1057,0.1176,0.1288,Body Scrub & Wrap,"Felt so relaxed afterwards, slept like a baby.",2024-01-14
+1058,0.0588,0.416,Infrared Sauna Session,Highly recommend to anyone needing stress relief.,2023-06-21
+1058,0.1765,0.3106,Infrared Sauna Session,Solid but didn't feel the wow factor.,2023-12-20
+1059,0.1176,0.0901,Prenatal Massage,Such a calming and rejuvenating experience.,2023-07-22
+1059,0.1176,0.151,Sports Massage,Average experience overall.,2023-10-14
+1059,0.1765,0.1126,Sports Massage,The therapist really listened to my needs.,2023-11-05
+1060,0.3529,0.2683,Aromatherapy Massage,The pressure was too light even after I asked for more.,2024-03-15
+1060,0.0588,0.3559,Aromatherapy Massage,Therapist was late and seemed rushed.,2023-09-26
+1060,0.4706,0.2834,Aromatherapy Massage,Perfect way to unwind after a long work week.,2024-02-26
+1060,0.3529,0.2993,Hot Stone Massage,Expected more based on the description.,2023-09-29
+1060,0.2941,0.3374,Aromatherapy Massage,Met expectations but didn't exceed them.,2023-11-01
+1060,0.4118,0.2402,Aromatherapy Massage,Left feeling like a completely new person.,2023-08-07
+1060,0.2941,0.2434,Aromatherapy Massage,"Felt so relaxed afterwards, slept like a baby.",2023-12-19
+1061,0.5294,0.3291,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-11-22
+1061,0.3529,0.2661,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-10-27
+1061,0.5294,0.241,Lymphatic Drainage,Would not book again at this price.,2023-10-21
+1061,0.2353,0.3373,Lymphatic Drainage,Decent service but I've had better.,2024-02-09
+1061,0.4706,0.2598,Reflexology,Didn't feel much difference afterwards.,2023-10-24
+1061,0.1765,0.2964,Lymphatic Drainage,"It was okay, nothing special.",2024-03-15
+1062,0.1176,0.5977,Corporate Wellness Session,Too expensive for what you get.,2024-03-14
+1062,0.2353,0.4999,Ayurvedic Treatment,"Felt so relaxed afterwards, slept like a baby.",2023-10-08
+1062,0.3529,0.559,Wellness Package,Perfect way to unwind after a long work week.,2024-02-19
+1062,0.2353,0.6137,Corporate Wellness Session,"The session was fine, therapist was punctual.",2023-07-20
+1062,0.2941,0.5617,Wellness Package,"Not bad for a first try, might come back.",2023-10-08
+1062,0.1176,0.6433,Wellness Package,Incredible experience from booking to finish.,2024-02-13
+1062,0.2941,0.4793,Wellness Package,"It was okay, nothing special.",2023-09-24
+1062,0.1765,0.4006,Wellness Package,Perfect way to unwind after a long work week.,2023-07-06
+1062,0.4706,0.6349,Wellness Package,"Five stars, no complaints at all.",2023-12-25
+1062,0.4118,0.2598,Corporate Wellness Session,Left feeling like a completely new person.,2023-11-05
+1063,0.0,0.3161,Corporate Wellness Session,"The session was fine, therapist was punctual.",2024-03-05
+1063,0.1176,0.2281,Corporate Wellness Session,My go-to for self-care. Consistently excellent.,2023-09-12
+1063,0.2353,0.1707,Wellness Package,Met expectations but didn't exceed them.,2023-09-29
+1063,0.2353,0.2693,Corporate Wellness Session,"Wonderful therapist, very knowledgeable.",2023-08-23
+1063,0.1176,0.2597,Wellness Package,The convenience of in-home service is unbeatable.,2023-07-08
+1063,0.0588,0.1918,Wellness Package,Decent service but I've had better.,2024-02-13
+1063,0.0,0.3094,Corporate Wellness Session,Would not book again at this price.,2023-11-27
+1063,0.1765,0.2598,Wellness Package,"Wonderful therapist, very knowledgeable.",2023-10-21
+1063,0.0,0.2268,Wellness Package,"It was okay, nothing special.",2023-11-13
+1063,0.1765,0.2913,Wellness Package,"The booking process was smooth, session was standard.",2023-11-05
+1064,0.4706,0.5858,Hot Stone Massage,I've tried several services and loved them all.,2023-08-05
+1064,0.4118,0.5386,Hot Stone Massage,Solid but didn't feel the wow factor.,2023-12-23
+1064,0.5294,0.6404,Hot Stone Massage,Booking was confusing and support was slow to respond.,2024-03-15
+1064,0.7647,0.7791,Hot Stone Massage,The therapist really listened to my needs.,2024-01-24
+1064,0.4706,0.5452,Hot Stone Massage,I've tried several services and loved them all.,2023-06-25
+1064,0.4706,0.2598,Aromatherapy Massage,Highly recommend to anyone needing stress relief.,2023-06-25
+1065,0.1765,0.0812,Meditation & Breathwork,Best massage I've ever had. Worth every dollar.,2023-06-20
+1065,0.0588,0.0932,Ayurvedic Treatment,A luxury experience without the spa markup.,2023-07-13
+1065,0.1765,0.0862,Cryotherapy,The therapist really listened to my needs.,2024-02-21
+1065,0.0,0.0719,Ayurvedic Treatment,Felt a bit impersonal for an in-home service.,2024-02-22
+1065,0.0,0.1226,Ayurvedic Treatment,Service was adequate but room was a bit cold.,2023-08-22
+1065,0.1176,0.0681,Ayurvedic Treatment,Disappointing compared to my usual spa.,2023-10-27
+1065,0.0,0.0634,Ayurvedic Treatment,"It was okay, nothing special.",2024-03-15
+1065,0.0,0.1168,Cryotherapy,"Not bad for a first try, might come back.",2023-09-05
+1065,0.1765,0.0997,Ayurvedic Treatment,The pressure was too light even after I asked for more.,2023-10-02
+1065,0.0,0.0643,Ayurvedic Treatment,Incredible experience from booking to finish.,2023-06-07
+1066,0.2353,0.2263,Sports Massage,Perfect way to unwind after a long work week.,2023-11-30
+1066,0.1176,0.1596,Swedish Massage,Solid but didn't feel the wow factor.,2023-08-18
+1066,0.1176,0.1798,Deep Tissue Massage,Great value for a premium wellness service.,2023-08-04
+1066,0.1765,0.1482,Deep Tissue Massage,Met expectations but didn't exceed them.,2023-11-28
+1066,0.0,0.114,Swedish Massage,"Felt so relaxed afterwards, slept like a baby.",2023-12-08
+1067,0.0588,0.1678,Ayurvedic Treatment,Disappointing compared to my usual spa.,2023-09-20
+1067,0.1765,0.1544,Infrared Sauna Session,Booking was seamless and the session was perfect.,2023-07-12
+1067,0.1176,0.2598,Float Tank Session,Would not book again at this price.,2023-09-21
+1067,0.0588,0.1774,Infrared Sauna Session,Would not book again at this price.,2023-10-07
+1068,0.5294,0.1711,Couples Massage,Didn't feel much difference afterwards.,2024-03-15
+1068,0.5294,0.2346,Couples Massage,Met expectations but didn't exceed them.,2023-12-31
+1069,0.4118,0.2715,Stretching & Mobility Session,My skin has never looked better after the facial.,2023-08-08
+1069,0.5294,0.251,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2024-03-15
+1069,0.2941,0.159,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2023-07-13
+1069,0.2353,0.24,Stretching & Mobility Session,Service was adequate but room was a bit cold.,2023-06-17
+1069,0.2941,0.2819,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2024-03-03
+1069,0.2941,0.2017,Stretching & Mobility Session,Too expensive for what you get.,2023-12-28
+1069,0.2353,0.2403,Reflexology,"Not bad for a first try, might come back.",2023-06-28
+1070,0.0,0.0594,Hydrating Facial,"It was okay, nothing special.",2024-03-15
+1070,0.0,0.0507,Acne Treatment Facial,Too expensive for what you get.,2023-07-19
+1070,0.2353,0.0163,Hydrating Facial,"It was okay, nothing special.",2023-08-17
+1070,0.0,0.0038,Hydrating Facial,Disappointing compared to my usual spa.,2024-02-10
+1070,0.1176,0.2598,Acne Treatment Facial,Good but not sure I'd pay full price again.,2023-10-27
+1070,0.0,0.0075,Hydrating Facial,Incredible experience from booking to finish.,2024-02-24
+1070,0.0,0.0382,Hydrating Facial,Average experience overall.,2024-03-14
+1070,0.0588,0.0405,Hydrating Facial,Would not book again at this price.,2023-10-31
+1070,0.0,0.0243,Deep Tissue Massage,Too expensive for what you get.,2023-10-02
+1070,0.0,0.0252,Hydrating Facial,"The booking process was smooth, session was standard.",2023-12-30
+1070,0.1176,0.0,Hydrating Facial,Service was adequate but room was a bit cold.,2024-02-23
+1071,0.5294,0.7086,Ayurvedic Treatment,Best massage I've ever had. Worth every dollar.,2024-01-24
+1071,0.4118,0.6515,Couples Massage,Such a calming and rejuvenating experience.,2024-03-15
+1071,0.6471,0.6448,Hot Stone Massage,Incredible experience from booking to finish.,2023-06-22
+1071,0.4706,0.5844,Hot Stone Massage,"Wonderful therapist, very knowledgeable.",2023-12-30
+1071,0.5882,0.6371,Hot Stone Massage,"Not bad for a first try, might come back.",2024-03-15
+1072,1.0,0.4701,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-12-01
+1072,0.8824,0.4434,Lymphatic Drainage,I've tried several services and loved them all.,2023-09-26
+1072,0.8235,0.2598,Body Scrub & Wrap,A luxury experience without the spa markup.,2024-03-07
+1072,0.1765,0.4764,Body Scrub & Wrap,Perfect way to unwind after a long work week.,2023-09-19
+1072,0.1765,0.3435,Lymphatic Drainage,"Wonderful therapist, very knowledgeable.",2024-02-16
+1072,0.8235,0.4722,Body Scrub & Wrap,Solid but didn't feel the wow factor.,2024-01-17
+1072,0.1765,0.444,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-08-25
+1072,0.8824,0.4956,Body Scrub & Wrap,My go-to for self-care. Consistently excellent.,2024-03-15
+1072,0.8235,0.4922,Lymphatic Drainage,A luxury experience without the spa markup.,2024-01-29
+1073,0.5294,0.5465,Couples Massage,The convenience of in-home service is unbeatable.,2024-01-16
+1073,0.5882,0.469,Corporate Wellness Session,The aromatherapy oils they used were divine.,2023-12-19
+1073,0.1765,0.5208,Corporate Wellness Session,Perfect way to unwind after a long work week.,2024-03-15
+1073,0.4118,0.4664,Corporate Wellness Session,Best massage I've ever had. Worth every dollar.,2023-08-10
+1074,0.4118,0.1861,Acne Treatment Facial,The therapist really listened to my needs.,2023-11-09
+1074,0.2941,0.1909,Acne Treatment Facial,A luxury experience without the spa markup.,2023-11-06
+1074,0.2941,0.1186,Acne Treatment Facial,Would not book again at this price.,2023-12-28
+1074,0.1765,0.2092,Acne Treatment Facial,Highly recommend to anyone needing stress relief.,2023-11-20
+1074,0.2941,0.1342,Acne Treatment Facial,Great value for a premium wellness service.,2023-11-30
+1074,0.0588,0.208,Acne Treatment Facial,Not worth the premium price point.,2023-09-21
+1074,0.0,0.1907,Acne Treatment Facial,Great value for a premium wellness service.,2024-02-06
+1074,0.0588,0.2118,Acne Treatment Facial,Not worth the premium price point.,2023-11-08
+1075,0.3529,0.186,Anti-Aging Facial,Best massage I've ever had. Worth every dollar.,2023-07-31
+1075,0.3529,0.2663,Anti-Aging Facial,The therapist really listened to my needs.,2024-03-15
+1075,0.1765,0.1379,Anti-Aging Facial,"Not bad for a first try, might come back.",2023-07-21
+1075,0.1765,0.261,Acne Treatment Facial,"The booking process was smooth, session was standard.",2024-03-15
+1075,0.2353,0.1922,Infrared Sauna Session,"Five stars, no complaints at all.",2023-08-13
+1075,0.0588,0.2606,Anti-Aging Facial,My skin has never looked better after the facial.,2023-08-09
+1075,0.1765,0.2193,Classic Facial,"Not bad for a first try, might come back.",2023-09-08
+1075,0.1765,0.2374,Classic Facial,Perfect way to unwind after a long work week.,2023-11-29
+1075,0.1176,0.1647,Anti-Aging Facial,"The booking process was smooth, session was standard.",2023-08-23
+1075,0.0588,0.2228,Anti-Aging Facial,Met expectations but didn't exceed them.,2023-07-06
+1075,0.2353,0.1362,Acne Treatment Facial,I've tried several services and loved them all.,2023-11-29
+1075,0.0588,0.1921,Anti-Aging Facial,Service was adequate but room was a bit cold.,2024-03-15
+1076,0.5294,0.2598,Prenatal Massage,The therapist really listened to my needs.,2024-03-15
+1076,0.6471,0.3118,Deep Tissue Massage,"It was okay, nothing special.",2023-06-07
+1076,0.4706,0.2331,Deep Tissue Massage,Not worth the premium price point.,2023-12-20
+1076,0.2941,0.3878,Prenatal Massage,Not worth the premium price point.,2023-10-21
+1076,0.5294,0.3735,Prenatal Massage,A luxury experience without the spa markup.,2023-10-20
+1076,0.3529,0.3468,Swedish Massage,Highly recommend to anyone needing stress relief.,2023-06-21
+1076,0.2353,0.2598,Deep Tissue Massage,Decent service but I've had better.,2023-11-08
+1077,0.1176,0.1894,Ayurvedic Treatment,Met expectations but didn't exceed them.,2023-08-25
+1078,0.2353,0.2257,Lymphatic Drainage,Felt a bit impersonal for an in-home service.,2023-06-05
+1078,0.2353,0.2926,Reflexology,"Felt so relaxed afterwards, slept like a baby.",2024-03-15
+1079,0.5882,0.4349,Swedish Massage,Left feeling like a completely new person.,2023-07-29
+1079,0.4118,0.5446,Swedish Massage,"Wonderful therapist, very knowledgeable.",2023-06-20
+1079,0.4118,0.5682,Swedish Massage,My go-to for self-care. Consistently excellent.,2023-08-07
+1079,0.3529,0.6268,Sports Massage,The therapist really listened to my needs.,2023-12-30
+1079,0.4706,0.6582,Corporate Wellness Session,Great value for a premium wellness service.,2023-07-28
+1079,0.2941,0.6251,Prenatal Massage,Booking was seamless and the session was perfect.,2023-08-05
+1079,0.5882,0.4357,Swedish Massage,Loved it! Will definitely book again.,2023-09-05
+1079,0.4706,0.5256,Deep Tissue Massage,The convenience of in-home service is unbeatable.,2024-01-13
+1079,0.6471,0.4468,Aromatherapy Massage,"Felt so relaxed afterwards, slept like a baby.",2023-11-25
+1079,0.5882,0.4435,Sports Massage,"My therapist was amazing, very professional.",2023-12-14
+1079,0.5294,0.6842,Prenatal Massage,My skin has never looked better after the facial.,2023-11-11
+1080,0.0,0.1744,Classic Facial,Decent service but I've had better.,2024-02-23
+1080,0.0,0.1309,Classic Facial,Not worth the premium price point.,2024-03-09
+1080,0.2353,0.1445,Classic Facial,Service was adequate but room was a bit cold.,2023-07-10
+1080,0.0588,0.1728,Classic Facial,Not worth the premium price point.,2023-06-08
+1080,0.1176,0.2203,Classic Facial,The therapist really listened to my needs.,2023-11-23
+1080,0.3529,0.1292,Classic Facial,Left feeling like a completely new person.,2024-02-01
+1080,0.0,0.2157,Acne Treatment Facial,Expected more based on the description.,2023-10-15
+1080,0.1765,0.2092,Anti-Aging Facial,Such a calming and rejuvenating experience.,2023-08-02
+1081,0.0588,0.2627,Body Scrub & Wrap,Average experience overall.,2023-06-25
+1082,0.1765,0.012,Reiki Healing,Met expectations but didn't exceed them.,2023-10-11
+1082,0.0,0.0243,Reiki Healing,Not worth the premium price point.,2024-03-12
+1082,0.0,0.0187,Reiki Healing,Average experience overall.,2024-03-03
+1082,0.0,0.2598,Reiki Healing,Met expectations but didn't exceed them.,2023-11-10
+1082,0.1765,0.0586,Reiki Healing,Didn't feel much difference afterwards.,2024-03-05
+1082,0.0,0.0502,Reiki Healing,I've tried several services and loved them all.,2023-10-28
+1082,0.0,0.0585,Reiki Healing,Didn't feel much difference afterwards.,2024-03-15
+1083,0.0588,0.1029,Reiki Healing,Expected more based on the description.,2023-07-17
+1083,0.1176,0.1356,Reiki Healing,Didn't feel much difference afterwards.,2023-12-08
+1083,0.0,0.1428,Reiki Healing,"The session was fine, therapist was punctual.",2023-10-21
+1083,0.0588,0.2598,Reiki Healing,"Felt so relaxed afterwards, slept like a baby.",2024-01-13
+1083,0.1765,0.193,Reiki Healing,Incredible experience from booking to finish.,2023-07-09
+1083,0.0,0.1982,Infrared Sauna Session,Therapist was late and seemed rushed.,2024-02-07
+1083,0.0588,0.2598,Infrared Sauna Session,Best massage I've ever had. Worth every dollar.,2024-02-06
+1084,0.0,0.0275,Hydrating Facial,Average experience overall.,2023-12-07
+1084,0.0,0.0387,Hydrating Facial,Didn't feel much difference afterwards.,2024-03-15
+1084,0.1765,0.078,Hydrating Facial,Good but not sure I'd pay full price again.,2024-01-01
+1084,0.0588,0.0203,Hydrating Facial,Didn't feel much difference afterwards.,2024-03-10
+1084,0.0588,0.0123,Hydrating Facial,"Felt so relaxed afterwards, slept like a baby.",2023-12-23
+1084,0.0588,0.064,Hydrating Facial,Great value for a premium wellness service.,2024-03-01
+1085,0.4118,0.3802,Wellness Package,Perfect way to unwind after a long work week.,2024-03-12
+1085,0.2941,0.3678,Corporate Wellness Session,Loved it! Will definitely book again.,2023-10-20
+1085,0.5882,0.5035,Wellness Package,The therapist really listened to my needs.,2024-01-13
+1085,0.5882,0.4121,Wellness Package,"Felt so relaxed afterwards, slept like a baby.",2023-08-07
+1086,0.7059,0.5483,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-10-05
+1086,0.6471,0.4854,Lymphatic Drainage,"Not bad for a first try, might come back.",2023-11-05
+1086,0.5294,0.4389,Lymphatic Drainage,The aromatherapy oils they used were divine.,2024-02-22
+1086,0.5294,0.5726,Body Scrub & Wrap,Highly recommend to anyone needing stress relief.,2024-03-02
+1086,0.6471,0.3895,Lymphatic Drainage,Great value for a premium wellness service.,2023-11-19
+1086,0.1765,0.3647,Lymphatic Drainage,Great value for a premium wellness service.,2024-01-02
+1087,0.7647,0.5487,Body Scrub & Wrap,Highly recommend to anyone needing stress relief.,2023-08-15
+1087,0.1765,0.5922,Body Scrub & Wrap,I've tried several services and loved them all.,2023-09-01
+1087,0.5882,0.5055,Body Scrub & Wrap,Decent service but I've had better.,2023-06-21
+1087,0.8824,0.6414,Body Scrub & Wrap,The therapist really listened to my needs.,2023-10-10
+1087,0.1765,0.5242,Body Scrub & Wrap,Disappointing compared to my usual spa.,2024-02-12
+1087,0.5882,0.2598,Lymphatic Drainage,Perfect way to unwind after a long work week.,2024-02-17
+1087,0.7647,0.7182,Lymphatic Drainage,Average experience overall.,2023-09-01
+1088,0.1765,0.1968,Hydrating Facial,"My therapist was amazing, very professional.",2023-10-19
+1088,0.1765,0.2352,Hydrating Facial,Met expectations but didn't exceed them.,2024-01-31
+1088,0.0,0.2516,Classic Facial,Loved it! Will definitely book again.,2024-01-19
+1089,0.1176,0.1346,Meditation & Breathwork,Didn't feel much difference afterwards.,2023-07-29
+1089,0.0588,0.2598,Sound Bath Therapy,Booking was confusing and support was slow to respond.,2024-02-22
+1089,0.2353,0.0827,Meditation & Breathwork,Such a calming and rejuvenating experience.,2023-10-05
+1089,0.0,0.1072,Meditation & Breathwork,"Five stars, no complaints at all.",2023-08-11
+1089,0.0,0.1746,Meditation & Breathwork,Too expensive for what you get.,2023-09-17
+1089,0.1765,0.1427,Meditation & Breathwork,"It was okay, nothing special.",2024-03-15
+1089,0.0,0.1795,Cupping Therapy,Expected more based on the description.,2023-06-08
+1089,0.0588,0.2598,Meditation & Breathwork,"It was okay, nothing special.",2023-11-08
+1090,0.2353,0.1474,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2023-09-21
+1090,0.1176,0.0944,Body Scrub & Wrap,I've tried several services and loved them all.,2024-02-13
+1090,0.1765,0.1581,Lymphatic Drainage,Left feeling like a completely new person.,2023-12-27
+1090,0.2353,0.1019,Body Scrub & Wrap,Decent service but I've had better.,2023-12-18
+1090,0.1765,0.1544,Reflexology,Left feeling like a completely new person.,2023-11-02
+1090,0.2353,0.1686,Reflexology,Would not book again at this price.,2023-09-01
+1090,0.4706,0.1192,Stretching & Mobility Session,Booking was confusing and support was slow to respond.,2023-12-30
+1090,0.1176,0.176,Stretching & Mobility Session,Highly recommend to anyone needing stress relief.,2023-10-05
+1090,0.2353,0.1245,Reflexology,Decent service but I've had better.,2024-03-10
+1091,0.0,0.2462,Hydrating Facial,Decent service but I've had better.,2023-12-12
+1091,0.0,0.2856,Sports Massage,Expected more based on the description.,2023-07-11
+1091,0.1765,0.2228,Sports Massage,My skin has never looked better after the facial.,2023-09-26
+1091,0.0,0.2598,Sports Massage,The convenience of in-home service is unbeatable.,2023-11-14
+1091,0.1176,0.2347,Sports Massage,Booking was seamless and the session was perfect.,2024-03-15
+1091,0.0,0.2715,Swedish Massage,Didn't feel much difference afterwards.,2023-07-17
+1092,0.0,0.0882,Classic Facial,Not worth the premium price point.,2023-11-23
+1092,0.0,0.055,Acne Treatment Facial,Booking was seamless and the session was perfect.,2023-09-21
+1092,0.0,0.1189,Acne Treatment Facial,Highly recommend to anyone needing stress relief.,2024-01-20
+1092,0.0,0.1011,Acne Treatment Facial,Perfect way to unwind after a long work week.,2024-03-15
+1092,0.0,0.0463,Classic Facial,"The booking process was smooth, session was standard.",2023-11-17
+1092,0.0,0.0684,Classic Facial,Disappointing compared to my usual spa.,2024-02-29
+1092,0.0,0.1071,Reflexology,Solid but didn't feel the wow factor.,2024-03-11
+1092,0.0,0.061,Classic Facial,Service was adequate but room was a bit cold.,2023-09-17
+1092,0.0588,0.2598,Classic Facial,Such a calming and rejuvenating experience.,2024-03-15
+1093,0.2941,0.171,Acne Treatment Facial,"Wonderful therapist, very knowledgeable.",2023-07-12
+1093,0.1765,0.2639,Sound Bath Therapy,My go-to for self-care. Consistently excellent.,2023-09-17
+1094,0.0588,0.0392,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-08-31
+1094,0.0,0.0555,Anti-Aging Facial,"The session was fine, therapist was punctual.",2024-03-15
+1094,0.2941,0.0782,Hydrating Facial,"My therapist was amazing, very professional.",2023-09-12
+1094,0.1765,0.024,Hydrating Facial,Such a calming and rejuvenating experience.,2023-10-23
+1094,0.2353,0.0763,Hydrating Facial,The pressure was too light even after I asked for more.,2023-11-20
+1094,0.2353,0.0567,Hydrating Facial,Incredible experience from booking to finish.,2024-02-01
+1094,0.0,0.0311,Classic Facial,"Not bad for a first try, might come back.",2023-12-01
+1094,0.0588,0.0424,Hydrating Facial,Booking was confusing and support was slow to respond.,2024-03-15
+1094,0.0588,0.0668,Classic Facial,Didn't feel much difference afterwards.,2024-02-05
+1095,0.2353,0.2253,Hydrating Facial,Met expectations but didn't exceed them.,2024-02-15
+1095,0.2353,0.285,Hydrating Facial,Solid but didn't feel the wow factor.,2023-11-10
+1095,0.2941,0.1944,Hydrating Facial,"The session was fine, therapist was punctual.",2023-10-25
+1095,0.1176,0.211,Hydrating Facial,Best massage I've ever had. Worth every dollar.,2023-06-13
+1096,0.0588,0.2974,Deep Tissue Massage,Too expensive for what you get.,2023-10-04
+1096,0.0588,0.3174,Deep Tissue Massage,"Not bad for a first try, might come back.",2023-07-05
+1096,0.2941,0.2432,Lymphatic Drainage,Great value for a premium wellness service.,2023-07-27
+1096,0.2941,0.3429,Deep Tissue Massage,"Wonderful therapist, very knowledgeable.",2023-07-07
+1096,0.0,0.2081,Swedish Massage,Too expensive for what you get.,2023-10-14
+1097,0.2353,0.2004,Reflexology,"Not bad for a first try, might come back.",2024-03-15
+1098,0.1765,0.3694,Swedish Massage,Booking was confusing and support was slow to respond.,2023-06-16
+1098,0.2353,0.4013,Hot Stone Massage,Average experience overall.,2023-06-13
+1098,0.0588,0.3983,Swedish Massage,"Wonderful therapist, very knowledgeable.",2024-01-01
+1099,0.7059,0.7138,Wellness Package,I've tried several services and loved them all.,2024-02-24
+1099,0.4706,0.7573,Wellness Package,Met expectations but didn't exceed them.,2023-07-23
+1099,0.5294,0.6931,Wellness Package,Highly recommend to anyone needing stress relief.,2023-11-30
+1099,0.7059,0.7229,Wellness Package,Best massage I've ever had. Worth every dollar.,2023-08-13
+1099,0.5294,0.7513,Wellness Package,Great value for a premium wellness service.,2023-11-07
+1099,0.6471,0.7952,Wellness Package,The convenience of in-home service is unbeatable.,2023-06-22
+1100,0.2941,0.2472,Lymphatic Drainage,Perfect way to unwind after a long work week.,2023-09-27
+1100,0.1176,0.2282,Lymphatic Drainage,Perfect way to unwind after a long work week.,2023-07-19
+1100,0.2941,0.2549,Reflexology,"Five stars, no complaints at all.",2024-01-27
+1100,0.1765,0.2875,Body Scrub & Wrap,"Not bad for a first try, might come back.",2024-02-19
+1100,0.2353,0.2022,Lymphatic Drainage,"The session was fine, therapist was punctual.",2023-11-04
+1100,0.1765,0.3581,Lymphatic Drainage,"My therapist was amazing, very professional.",2023-10-15
+1100,0.2353,0.3433,Sound Bath Therapy,Didn't feel much difference afterwards.,2023-09-08
+1100,0.1765,0.2598,Lymphatic Drainage,Good but not sure I'd pay full price again.,2023-12-15
+1101,0.1765,0.1496,Aromatherapy Massage,I've tried several services and loved them all.,2024-01-03
+1101,0.1765,0.2418,Couples Massage,Good but not sure I'd pay full price again.,2023-06-24
+1101,0.0588,0.2132,Aromatherapy Massage,Incredible experience from booking to finish.,2023-06-28
+1101,0.0,0.2598,Couples Massage,Decent service but I've had better.,2024-02-11
+1101,0.0588,0.1951,Aromatherapy Massage,The pressure was too light even after I asked for more.,2024-01-22
+1101,0.1176,0.2583,Couples Massage,A luxury experience without the spa markup.,2023-07-01
+1101,0.1765,0.244,Aromatherapy Massage,"It was okay, nothing special.",2023-09-08
+1102,0.2353,0.3423,Hot Stone Massage,The aromatherapy oils they used were divine.,2024-02-29
+1102,0.2353,0.3108,Deep Tissue Massage,Booking was seamless and the session was perfect.,2023-08-04
+1102,0.1765,0.2598,Sports Massage,"The session was fine, therapist was punctual.",2024-02-07
+1102,0.1765,0.2747,Couples Massage,The convenience of in-home service is unbeatable.,2023-07-14
+1102,0.1176,0.207,Sports Massage,"Not bad for a first try, might come back.",2024-03-15
+1102,0.3529,0.2457,Sports Massage,Felt a bit impersonal for an in-home service.,2023-10-16
+1102,0.1765,0.1958,Sports Massage,Highly recommend to anyone needing stress relief.,2024-02-23
+1103,0.3529,0.1186,Prenatal Massage,"Five stars, no complaints at all.",2024-03-15
+1103,0.0,0.208,Sports Massage,Decent service but I've had better.,2023-09-12
+1103,0.1765,0.1848,Sports Massage,Decent service but I've had better.,2024-01-19
+1104,0.0,0.0554,Cupping Therapy,Not worth the premium price point.,2023-07-25
+1104,0.0,0.0697,Reiki Healing,Disappointing compared to my usual spa.,2023-06-16
+1104,0.0,0.0738,Cupping Therapy,Too expensive for what you get.,2023-10-13
+1104,0.1176,0.0991,Cupping Therapy,The convenience of in-home service is unbeatable.,2024-02-19
+1104,0.2353,0.2598,Cupping Therapy,Average experience overall.,2024-03-15
+1105,0.0,0.0548,Cupping Therapy,Felt a bit impersonal for an in-home service.,2023-12-22
+1105,0.0,0.1174,Meditation & Breathwork,Left feeling like a completely new person.,2024-01-04
+1105,0.3529,0.1023,Infrared Sauna Session,Met expectations but didn't exceed them.,2024-03-15
+1105,0.1176,0.1003,Meditation & Breathwork,Solid but didn't feel the wow factor.,2024-03-04
+1105,0.0,0.0824,Meditation & Breathwork,The pressure was too light even after I asked for more.,2023-06-26
+1105,0.0,0.1266,Reiki Healing,Left feeling like a completely new person.,2024-02-22
+1105,0.1176,0.1358,Reiki Healing,I've tried several services and loved them all.,2023-09-10
+1106,0.1176,0.1752,Deep Tissue Massage,Perfect way to unwind after a long work week.,2023-06-15
+1106,0.1765,0.2598,Prenatal Massage,Therapist was late and seemed rushed.,2023-09-30
+1106,0.0588,0.2544,Swedish Massage,The therapist really listened to my needs.,2023-08-25
+1106,0.0588,0.2663,Swedish Massage,The pressure was too light even after I asked for more.,2023-08-17
+1106,0.0588,0.2204,Swedish Massage,Felt a bit impersonal for an in-home service.,2024-01-21
+1106,0.0,0.2537,Deep Tissue Massage,"Not bad for a first try, might come back.",2023-08-09
+1107,0.0,0.1323,Float Tank Session,The convenience of in-home service is unbeatable.,2024-02-29
+1107,0.0,0.1398,Cryotherapy,"It was okay, nothing special.",2023-11-01
+1107,0.0588,0.0784,Cupping Therapy,The convenience of in-home service is unbeatable.,2024-03-15
+1107,0.0588,0.1769,Infrared Sauna Session,I've tried several services and loved them all.,2023-09-15
+1107,0.1765,0.1188,Ayurvedic Treatment,My go-to for self-care. Consistently excellent.,2023-09-02
+1107,0.0,0.1448,Cupping Therapy,"It was okay, nothing special.",2023-07-09
+1107,0.0,0.1597,Meditation & Breathwork,Not worth the premium price point.,2023-08-13
+1108,0.5294,0.2857,Sports Massage,Left feeling like a completely new person.,2023-11-17
+1108,0.4118,0.3423,Hot Stone Massage,Solid but didn't feel the wow factor.,2023-08-30
+1108,0.6471,0.2822,Sports Massage,Great value for a premium wellness service.,2023-06-10
+1108,0.3529,0.2598,Sports Massage,Incredible experience from booking to finish.,2024-02-03
+1108,0.1765,0.4798,Sports Massage,Left feeling like a completely new person.,2023-08-28
+1108,0.4706,0.4327,Sports Massage,"My therapist was amazing, very professional.",2024-01-27
+1108,0.1765,0.2598,Sports Massage,My go-to for self-care. Consistently excellent.,2023-12-23
+1108,0.2941,0.2598,Swedish Massage,Loved it! Will definitely book again.,2023-11-20
+1108,0.1765,0.3278,Sports Massage,Booking was seamless and the session was perfect.,2023-09-22
+1108,0.4706,0.4617,Sports Massage,The aromatherapy oils they used were divine.,2024-03-15
+1109,0.5882,0.4945,Swedish Massage,Perfect way to unwind after a long work week.,2024-01-07
+1109,0.4706,0.4212,Swedish Massage,A luxury experience without the spa markup.,2024-02-11
+1109,0.6471,0.4224,Deep Tissue Massage,"Felt so relaxed afterwards, slept like a baby.",2024-03-08
+1109,0.8824,0.5146,Deep Tissue Massage,Perfect way to unwind after a long work week.,2023-09-17
+1109,0.5294,0.2598,Lymphatic Drainage,"My therapist was amazing, very professional.",2023-10-10
+1109,0.6471,0.5108,Corporate Wellness Session,Loved it! Will definitely book again.,2023-08-23
+1109,0.5882,0.4363,Deep Tissue Massage,"Felt so relaxed afterwards, slept like a baby.",2023-07-11
+1109,0.2353,0.5181,Deep Tissue Massage,The therapist really listened to my needs.,2024-03-06
+1109,0.5882,0.5117,Deep Tissue Massage,The convenience of in-home service is unbeatable.,2023-12-06
+1109,0.4706,0.4888,Body Scrub & Wrap,"Felt so relaxed afterwards, slept like a baby.",2024-03-15
+1110,0.1765,0.1833,Classic Facial,The convenience of in-home service is unbeatable.,2023-08-08
+1110,0.2353,0.1974,Classic Facial,Felt a bit impersonal for an in-home service.,2024-02-04
+1110,0.2941,0.1515,Classic Facial,Service was adequate but room was a bit cold.,2023-10-16
+1110,0.1765,0.1709,Acne Treatment Facial,Great value for a premium wellness service.,2023-07-08
+1110,0.0,0.2447,Classic Facial,"My therapist was amazing, very professional.",2024-01-25
+1110,0.1176,0.2008,Acne Treatment Facial,Solid but didn't feel the wow factor.,2023-06-30
+1110,0.1765,0.1882,Classic Facial,"Five stars, no complaints at all.",2023-06-25
+1110,0.0,0.1781,Float Tank Session,Didn't feel much difference afterwards.,2023-07-17
+1111,0.5294,0.2598,Wellness Package,Loved it! Will definitely book again.,2023-07-02
+1111,0.2941,0.4555,Wellness Package,The pressure was too light even after I asked for more.,2024-02-10
+1111,0.4706,0.2598,Corporate Wellness Session,My skin has never looked better after the facial.,2023-12-31
+1111,0.2353,0.4822,Wellness Package,"Not bad for a first try, might come back.",2023-07-18
+1112,0.0,0.2968,Sound Bath Therapy,Disappointing compared to my usual spa.,2023-08-20
+1112,0.1765,0.3204,Hot Stone Massage,Service was adequate but room was a bit cold.,2023-08-27
+1112,0.0588,0.2003,Stretching & Mobility Session,Too expensive for what you get.,2023-11-14
+1112,0.1765,0.1804,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2024-03-15
+1112,0.0,0.3086,Reflexology,"It was okay, nothing special.",2023-08-02
+1113,0.4706,0.3168,Wellness Package,Solid but didn't feel the wow factor.,2023-10-06
+1114,0.1765,0.4128,Hot Stone Massage,Met expectations but didn't exceed them.,2024-03-15
+1114,0.3529,0.6739,Aromatherapy Massage,My skin has never looked better after the facial.,2023-11-15
+1114,0.5294,0.4237,Couples Massage,The therapist really listened to my needs.,2024-03-15
+1115,0.1176,0.1856,Reflexology,"Not bad for a first try, might come back.",2023-08-28
+1115,0.0588,0.0993,Reflexology,"The session was fine, therapist was punctual.",2023-10-29
+1115,0.1176,0.1166,Reflexology,Not worth the premium price point.,2023-06-07
+1116,0.2353,0.3721,Swedish Massage,Solid but didn't feel the wow factor.,2023-12-27
+1116,0.0588,0.2572,Prenatal Massage,"The booking process was smooth, session was standard.",2023-06-12
+1116,0.0588,0.2642,Prenatal Massage,"The booking process was smooth, session was standard.",2024-03-09
+1116,0.0588,0.2598,Prenatal Massage,Didn't feel much difference afterwards.,2023-08-08
+1116,0.1765,0.2259,Swedish Massage,A luxury experience without the spa markup.,2023-07-29
+1116,0.1765,0.2761,Aromatherapy Massage,Not worth the premium price point.,2023-12-31
+1116,0.0,0.272,Prenatal Massage,Expected more based on the description.,2023-07-17
+1117,0.0588,0.3241,Sports Massage,"The booking process was smooth, session was standard.",2024-02-03
+1117,0.0,0.3865,Sports Massage,The pressure was too light even after I asked for more.,2024-03-06
+1117,0.1176,0.262,Couples Massage,The therapist really listened to my needs.,2024-01-04
+1117,0.0588,0.2923,Sports Massage,Service was adequate but room was a bit cold.,2023-12-19
+1117,0.1765,0.2451,Prenatal Massage,"The booking process was smooth, session was standard.",2024-01-05
+1117,0.0,0.3045,Sports Massage,Too expensive for what you get.,2023-08-10
+1117,0.0588,0.2599,Swedish Massage,The convenience of in-home service is unbeatable.,2023-12-25
+1118,0.1176,0.3789,Couples Massage,The therapist really listened to my needs.,2024-01-05
+1118,0.2353,0.2747,Couples Massage,"Five stars, no complaints at all.",2023-10-26
+1118,0.2941,0.378,Prenatal Massage,My skin has never looked better after the facial.,2023-08-23
+1118,0.5294,0.2779,Couples Massage,"My therapist was amazing, very professional.",2023-10-12
+1118,0.3529,0.3093,Prenatal Massage,My go-to for self-care. Consistently excellent.,2024-02-21
+1118,0.3529,0.3487,Couples Massage,Highly recommend to anyone needing stress relief.,2023-09-08
+1118,0.4706,0.309,Couples Massage,"Five stars, no complaints at all.",2024-02-13
+1118,0.3529,0.4307,Couples Massage,Highly recommend to anyone needing stress relief.,2024-02-03
+1118,0.2941,0.3757,Couples Massage,Best massage I've ever had. Worth every dollar.,2023-09-06
+1118,0.2941,0.3335,Couples Massage,Left feeling like a completely new person.,2024-03-15
+1119,0.5294,0.7249,Swedish Massage,Incredible experience from booking to finish.,2024-01-23
+1119,0.5294,0.8031,Swedish Massage,"It was okay, nothing special.",2023-11-13
+1119,0.7059,0.6184,Swedish Massage,Incredible experience from booking to finish.,2024-03-09
+1119,0.5882,0.8712,Swedish Massage,Met expectations but didn't exceed them.,2024-02-26
+1119,0.7059,0.8104,Deep Tissue Massage,Such a calming and rejuvenating experience.,2023-11-15
+1119,0.5294,0.8964,Reiki Healing,"Five stars, no complaints at all.",2023-08-08
+1120,0.0,0.1983,Cupping Therapy,Decent service but I've had better.,2023-11-08
+1120,0.0,0.191,Sound Bath Therapy,Average experience overall.,2024-03-01
+1121,0.1765,0.2529,Float Tank Session,The therapist really listened to my needs.,2023-08-30
+1121,0.1765,0.192,Sound Bath Therapy,Booking was confusing and support was slow to respond.,2024-03-15
+1122,0.2941,0.2475,Couples Massage,Best massage I've ever had. Worth every dollar.,2023-10-01
+1122,0.1765,0.2268,Sports Massage,Best massage I've ever had. Worth every dollar.,2023-11-15
+1122,0.2941,0.1917,Prenatal Massage,"The booking process was smooth, session was standard.",2023-08-31
+1122,0.2353,0.1886,Prenatal Massage,Average experience overall.,2023-08-02
+1122,0.1765,0.1716,Prenatal Massage,Great value for a premium wellness service.,2024-02-15
+1122,0.1765,0.2114,Prenatal Massage,"Felt so relaxed afterwards, slept like a baby.",2023-10-13
+1123,0.1765,0.1503,Sound Bath Therapy,"It was okay, nothing special.",2023-09-10
+1124,0.0,0.0886,Hydrating Facial,Average experience overall.,2024-01-28
+1124,0.1176,0.084,Hydrating Facial,Loved it! Will definitely book again.,2023-08-08
+1124,0.1176,0.0176,Hydrating Facial,Incredible experience from booking to finish.,2023-10-18
+1124,0.1765,0.0734,Hydrating Facial,The pressure was too light even after I asked for more.,2023-07-22
+1124,0.0,0.0833,Anti-Aging Facial,Loved it! Will definitely book again.,2023-07-25
+1124,0.1176,0.0894,Hydrating Facial,"Five stars, no complaints at all.",2023-07-06
+1124,0.0,0.065,Hydrating Facial,Disappointing compared to my usual spa.,2023-09-05
+1124,0.0,0.0412,Hydrating Facial,A luxury experience without the spa markup.,2023-10-15
+1124,0.0,0.0229,Hydrating Facial,Disappointing compared to my usual spa.,2023-09-26
+1125,0.5294,0.3783,Body Scrub & Wrap,Perfect way to unwind after a long work week.,2023-12-31
+1125,0.1176,0.3531,Body Scrub & Wrap,Solid but didn't feel the wow factor.,2023-11-07
+1125,0.2353,0.4377,Body Scrub & Wrap,A luxury experience without the spa markup.,2023-09-20
+1126,0.0,0.0332,Acne Treatment Facial,Met expectations but didn't exceed them.,2024-02-01
+1126,0.0588,0.0034,Acne Treatment Facial,Booking was confusing and support was slow to respond.,2023-12-26
+1127,0.1176,0.2598,Body Scrub & Wrap,I've tried several services and loved them all.,2023-12-18
+1127,0.1176,0.2728,Body Scrub & Wrap,Such a calming and rejuvenating experience.,2023-06-11
+1127,0.1176,0.279,Lymphatic Drainage,"Felt so relaxed afterwards, slept like a baby.",2023-10-25
+1127,0.2941,0.3589,Reiki Healing,"Wonderful therapist, very knowledgeable.",2023-11-22
+1127,0.1765,0.3727,Body Scrub & Wrap,"The booking process was smooth, session was standard.",2023-10-19
+1127,0.0,0.3943,Body Scrub & Wrap,"The session was fine, therapist was punctual.",2023-09-01
+1128,0.1765,0.1928,Float Tank Session,Didn't feel much difference afterwards.,2024-02-06
+1128,0.0588,0.1575,Infrared Sauna Session,Not worth the premium price point.,2023-12-24
+1128,0.1176,0.2061,Infrared Sauna Session,"My therapist was amazing, very professional.",2023-10-22
+1128,0.0,0.1026,Ayurvedic Treatment,Solid but didn't feel the wow factor.,2023-11-03
+1128,0.0,0.2598,Infrared Sauna Session,Disappointing compared to my usual spa.,2024-03-15
+1128,0.2353,0.2011,Cryotherapy,Great value for a premium wellness service.,2023-09-26
+1128,0.0,0.195,Infrared Sauna Session,Therapist was late and seemed rushed.,2024-02-26
+1129,0.1176,0.0837,Cupping Therapy,The aromatherapy oils they used were divine.,2023-07-18
+1129,0.1176,0.1045,Float Tank Session,Best massage I've ever had. Worth every dollar.,2024-01-25
+1129,0.0588,0.1407,Meditation & Breathwork,Decent service but I've had better.,2024-01-06
+1129,0.1176,0.1411,Meditation & Breathwork,The aromatherapy oils they used were divine.,2023-07-15
+1129,0.1765,0.1893,Meditation & Breathwork,"Not bad for a first try, might come back.",2023-06-20
+1129,0.0,0.1901,Meditation & Breathwork,"Wonderful therapist, very knowledgeable.",2023-06-03
+1129,0.2353,0.2598,Sound Bath Therapy,The convenience of in-home service is unbeatable.,2023-07-10
+1129,0.0588,0.0894,Meditation & Breathwork,Great value for a premium wellness service.,2023-09-30
+1130,0.0,0.2673,Hydrating Facial,Not worth the premium price point.,2023-07-19
+1130,0.0,0.2598,Float Tank Session,Would not book again at this price.,2023-12-24
+1131,0.0,0.1462,Cryotherapy,"The booking process was smooth, session was standard.",2023-12-26
+1131,0.0,0.0843,Cupping Therapy,Decent service but I've had better.,2024-02-20
+1131,0.0,0.1022,Cupping Therapy,"The booking process was smooth, session was standard.",2024-01-01
+1131,0.0,0.1333,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2023-08-01
+1131,0.0588,0.083,Classic Facial,Booking was confusing and support was slow to respond.,2023-11-17
+1131,0.0,0.1091,Sound Bath Therapy,Solid but didn't feel the wow factor.,2023-09-12
+1132,0.2941,0.2129,Deep Tissue Massage,Booking was confusing and support was slow to respond.,2024-01-10
+1132,0.4118,0.183,Deep Tissue Massage,Loved it! Will definitely book again.,2023-12-12
+1132,0.4706,0.2495,Deep Tissue Massage,Service was adequate but room was a bit cold.,2024-01-08
+1132,0.3529,0.1561,Deep Tissue Massage,I've tried several services and loved them all.,2023-09-18
+1132,0.1765,0.1553,Aromatherapy Massage,Met expectations but didn't exceed them.,2024-03-04
+1132,0.2941,0.1349,Deep Tissue Massage,"The session was fine, therapist was punctual.",2024-03-05
+1132,0.2941,0.2553,Deep Tissue Massage,Solid but didn't feel the wow factor.,2023-12-21
+1133,0.0588,0.2598,Float Tank Session,The convenience of in-home service is unbeatable.,2023-11-25
+1133,0.0,0.1227,Sound Bath Therapy,Service was adequate but room was a bit cold.,2024-01-18
+1133,0.0,0.1182,Meditation & Breathwork,Loved it! Will definitely book again.,2023-09-12
+1133,0.1765,0.1155,Sound Bath Therapy,Met expectations but didn't exceed them.,2023-07-08
+1134,0.0,0.2279,Cupping Therapy,Didn't feel much difference afterwards.,2023-08-25
+1134,0.0588,0.1216,Sound Bath Therapy,Disappointing compared to my usual spa.,2023-11-30
+1134,0.1176,0.2598,Cupping Therapy,A luxury experience without the spa markup.,2024-01-21
+1134,0.0,0.2598,Meditation & Breathwork,"It was okay, nothing special.",2023-10-03
+1134,0.0588,0.1945,Cupping Therapy,"Not bad for a first try, might come back.",2024-03-15
+1134,0.1176,0.1286,Cupping Therapy,Loved it! Will definitely book again.,2023-08-13
+1134,0.0588,0.1374,Cupping Therapy,Disappointing compared to my usual spa.,2023-10-31
+1134,0.0588,0.1489,Reiki Healing,Highly recommend to anyone needing stress relief.,2024-03-15
+1134,0.1765,0.1671,Cupping Therapy,"It was okay, nothing special.",2023-06-28
+1135,0.0588,0.1418,Sound Bath Therapy,Disappointing compared to my usual spa.,2023-08-14
+1135,0.1765,0.0745,Cryotherapy,Booking was seamless and the session was perfect.,2023-11-29
+1135,0.0,0.085,Sound Bath Therapy,Would not book again at this price.,2023-08-03
+1135,0.0,0.1367,Corporate Wellness Session,Best massage I've ever had. Worth every dollar.,2023-12-31
+1135,0.0,0.1144,Sound Bath Therapy,Not worth the premium price point.,2023-12-26
+1135,0.0588,0.1393,Cupping Therapy,"It was okay, nothing special.",2023-07-13
+1135,0.1176,0.1022,Cupping Therapy,Service was adequate but room was a bit cold.,2023-09-26
+1136,0.1176,0.4372,Reflexology,Not worth the premium price point.,2023-06-26
+1136,0.2941,0.4584,Reflexology,My skin has never looked better after the facial.,2023-10-26
+1136,0.1765,0.3049,Reflexology,Service was adequate but room was a bit cold.,2023-12-26
+1136,0.1765,0.4294,Reflexology,Best massage I've ever had. Worth every dollar.,2023-07-15
+1136,0.3529,0.5094,Reflexology,Service was adequate but room was a bit cold.,2023-11-02
+1136,0.3529,0.4577,Lymphatic Drainage,Left feeling like a completely new person.,2023-11-26
+1136,0.4706,0.4477,Reflexology,I've tried several services and loved them all.,2023-12-24
+1137,0.0,0.1476,Acne Treatment Facial,Left feeling like a completely new person.,2023-08-10
+1137,0.0,0.0868,Acne Treatment Facial,Too expensive for what you get.,2024-02-06
+1137,0.0,0.2598,Acne Treatment Facial,Perfect way to unwind after a long work week.,2023-08-23
+1137,0.0,0.1633,Acne Treatment Facial,Service was adequate but room was a bit cold.,2023-09-18
+1137,0.0,0.1289,Acne Treatment Facial,"Not bad for a first try, might come back.",2023-09-01
+1137,0.0,0.1012,Acne Treatment Facial,"The session was fine, therapist was punctual.",2024-03-15
+1137,0.1176,0.0719,Acne Treatment Facial,Not worth the premium price point.,2024-01-09
+1137,0.0,0.1436,Acne Treatment Facial,Didn't feel much difference afterwards.,2023-11-13
+1137,0.0,0.1524,Acne Treatment Facial,I've tried several services and loved them all.,2023-09-04
+1138,0.2353,0.1281,Reflexology,The convenience of in-home service is unbeatable.,2023-08-04
+1138,0.1765,0.1881,Reflexology,Solid but didn't feel the wow factor.,2023-09-14
+1138,0.0588,0.1647,Lymphatic Drainage,"The booking process was smooth, session was standard.",2023-08-28
+1139,0.2353,0.3608,Float Tank Session,"The booking process was smooth, session was standard.",2023-12-25
+1139,0.1765,0.3789,Hydrating Facial,Service was adequate but room was a bit cold.,2023-07-08
+1139,0.1765,0.4141,Hydrating Facial,Booking was seamless and the session was perfect.,2023-06-18
+1139,0.1765,0.2758,Hydrating Facial,The pressure was too light even after I asked for more.,2023-12-13
+1139,0.2941,0.3325,Hydrating Facial,"Not bad for a first try, might come back.",2024-01-15
+1139,0.2353,0.3506,Hydrating Facial,The therapist really listened to my needs.,2023-08-16
+1139,0.1765,0.364,Hydrating Facial,"Five stars, no complaints at all.",2023-10-10
+1139,0.1765,0.2598,Hydrating Facial,Loved it! Will definitely book again.,2023-08-11
+1139,0.1176,0.324,Hydrating Facial,Perfect way to unwind after a long work week.,2023-09-28
+1140,0.0588,0.1156,Cryotherapy,The aromatherapy oils they used were divine.,2023-09-04
+1140,0.0588,0.1121,Ayurvedic Treatment,Booking was confusing and support was slow to respond.,2023-07-02
+1140,0.0,0.1132,Ayurvedic Treatment,The therapist really listened to my needs.,2023-11-24
+1140,0.1765,0.1071,Ayurvedic Treatment,Left feeling like a completely new person.,2024-02-10
+1140,0.0588,0.0723,Sound Bath Therapy,Would not book again at this price.,2023-08-23
+1141,0.0,0.0901,Cryotherapy,Solid but didn't feel the wow factor.,2024-03-02
+1141,0.0,0.0566,Ayurvedic Treatment,Would not book again at this price.,2024-02-28
+1141,0.0,0.0499,Ayurvedic Treatment,Good but not sure I'd pay full price again.,2024-01-05
+1141,0.0,0.0294,Ayurvedic Treatment,Incredible experience from booking to finish.,2024-03-15
+1141,0.0,0.0994,Ayurvedic Treatment,"It was okay, nothing special.",2024-03-15
+1141,0.0,0.0638,Reiki Healing,I've tried several services and loved them all.,2023-06-02
+1141,0.0588,0.2598,Sound Bath Therapy,My go-to for self-care. Consistently excellent.,2024-03-12
+1141,0.0,0.1068,Ayurvedic Treatment,Great value for a premium wellness service.,2023-09-02
+1141,0.1765,0.0645,Cryotherapy,A luxury experience without the spa markup.,2023-11-18
+1141,0.0,0.0287,Ayurvedic Treatment,Decent service but I've had better.,2023-09-24
+1142,0.1176,0.2753,Sports Massage,Booking was seamless and the session was perfect.,2023-11-27
+1142,0.1765,0.3209,Sports Massage,"The session was fine, therapist was punctual.",2024-03-14
+1142,0.3529,0.2751,Sports Massage,My go-to for self-care. Consistently excellent.,2024-01-23
+1142,0.3529,0.4044,Sports Massage,Loved it! Will definitely book again.,2023-09-15
+1143,0.4118,0.4812,Deep Tissue Massage,I've tried several services and loved them all.,2023-12-30
+1143,0.2353,0.4613,Deep Tissue Massage,Service was adequate but room was a bit cold.,2023-07-26
+1143,0.4118,0.4198,Deep Tissue Massage,Such a calming and rejuvenating experience.,2024-01-19
+1143,0.5294,0.3955,Deep Tissue Massage,Incredible experience from booking to finish.,2024-03-15
+1143,0.2353,0.3978,Deep Tissue Massage,Decent service but I've had better.,2023-09-12
+1143,0.2353,0.5467,Hot Stone Massage,"It was okay, nothing special.",2023-11-03
+1143,0.1765,0.2598,Deep Tissue Massage,"The session was fine, therapist was punctual.",2023-06-28
+1143,0.4706,0.5269,Deep Tissue Massage,Not worth the premium price point.,2023-09-27
+1143,0.1765,0.2598,Swedish Massage,Highly recommend to anyone needing stress relief.,2023-11-24
+1143,0.1765,0.3953,Deep Tissue Massage,The therapist really listened to my needs.,2023-07-28
+1143,0.4118,0.4357,Prenatal Massage,"The booking process was smooth, session was standard.",2024-01-14
+1144,0.4118,0.2449,Cupping Therapy,Not worth the premium price point.,2024-03-15
+1144,0.1176,0.2982,Cupping Therapy,"Not bad for a first try, might come back.",2023-09-05
+1144,0.1765,0.3855,Sound Bath Therapy,Met expectations but didn't exceed them.,2023-12-25
+1145,0.1765,0.1303,Stretching & Mobility Session,Best massage I've ever had. Worth every dollar.,2024-02-05
+1145,0.0,0.07,Reflexology,Incredible experience from booking to finish.,2023-09-26
+1145,0.2353,0.1371,Reflexology,My go-to for self-care. Consistently excellent.,2023-06-10
+1145,0.0588,0.153,Reflexology,Solid but didn't feel the wow factor.,2023-11-09
+1145,0.3529,0.157,Reflexology,Such a calming and rejuvenating experience.,2023-10-18
+1145,0.2941,0.1624,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-10-07
+1145,0.0,0.1144,Stretching & Mobility Session,Disappointing compared to my usual spa.,2023-08-05
+1146,0.0,0.1467,Classic Facial,Service was adequate but room was a bit cold.,2024-02-08
+1147,0.0,0.1615,Prenatal Massage,My go-to for self-care. Consistently excellent.,2023-08-09
+1147,0.0588,0.2598,Prenatal Massage,Service was adequate but room was a bit cold.,2024-01-13
+1147,0.2353,0.2165,Prenatal Massage,Best massage I've ever had. Worth every dollar.,2024-01-28
+1147,0.1765,0.2157,Prenatal Massage,Didn't feel much difference afterwards.,2023-11-27
+1147,0.1765,0.1404,Swedish Massage,Great value for a premium wellness service.,2023-06-05
+1147,0.3529,0.2025,Deep Tissue Massage,Decent service but I've had better.,2023-12-05
+1147,0.2353,0.2234,Prenatal Massage,Service was adequate but room was a bit cold.,2024-02-22
+1148,0.0,0.1585,Sound Bath Therapy,"My therapist was amazing, very professional.",2024-03-15
+1148,0.2353,0.1836,Meditation & Breathwork,Therapist was late and seemed rushed.,2023-09-11
+1148,0.0,0.1821,Meditation & Breathwork,Great value for a premium wellness service.,2024-02-02
+1148,0.1176,0.0909,Meditation & Breathwork,My skin has never looked better after the facial.,2023-08-15
+1148,0.0588,0.1345,Cupping Therapy,Decent service but I've had better.,2024-03-15
+1148,0.2353,0.0867,Sound Bath Therapy,A luxury experience without the spa markup.,2023-12-07
+1148,0.2353,0.1646,Meditation & Breathwork,Such a calming and rejuvenating experience.,2023-06-17
+1148,0.2353,0.2598,Lymphatic Drainage,"Not bad for a first try, might come back.",2023-08-17
+1148,0.1765,0.2598,Sound Bath Therapy,My go-to for self-care. Consistently excellent.,2023-11-10
+1148,0.3529,0.1022,Float Tank Session,Too expensive for what you get.,2024-03-09
+1149,0.3529,0.1907,Hot Stone Massage,My skin has never looked better after the facial.,2023-07-28
+1149,0.2941,0.2776,Sports Massage,Perfect way to unwind after a long work week.,2023-06-05
+1149,0.4118,0.2204,Deep Tissue Massage,Booking was seamless and the session was perfect.,2023-12-15
+1149,0.5294,0.2823,Sports Massage,Great value for a premium wellness service.,2023-06-13
+1149,0.4118,0.2069,Sports Massage,Good but not sure I'd pay full price again.,2023-08-02
+1149,0.1765,0.2598,Sports Massage,Felt a bit impersonal for an in-home service.,2023-09-08
+1149,0.2941,0.2772,Swedish Massage,Met expectations but didn't exceed them.,2023-07-20
+1149,0.6471,0.2877,Sports Massage,"Not bad for a first try, might come back.",2024-01-25
+1149,0.5882,0.2167,Prenatal Massage,Met expectations but didn't exceed them.,2023-12-04
+1149,0.4118,0.1769,Swedish Massage,"My therapist was amazing, very professional.",2023-12-11
+1150,0.0,0.1865,Cupping Therapy,"The session was fine, therapist was punctual.",2023-07-15
+1150,0.1765,0.268,Cupping Therapy,"Not bad for a first try, might come back.",2023-09-11
+1150,0.1176,0.2395,Meditation & Breathwork,The therapist really listened to my needs.,2024-03-12
+1150,0.4118,0.2561,Cupping Therapy,"It was okay, nothing special.",2024-01-07
+1150,0.2353,0.2058,Cupping Therapy,Good but not sure I'd pay full price again.,2023-09-06
+1150,0.1765,0.1829,Acne Treatment Facial,I've tried several services and loved them all.,2023-09-16
+1150,0.1765,0.2031,Cupping Therapy,Therapist was late and seemed rushed.,2023-10-24
+1150,0.2353,0.1846,Cupping Therapy,"Five stars, no complaints at all.",2023-09-04
+1150,0.2353,0.1501,Cupping Therapy,Solid but didn't feel the wow factor.,2023-09-04
+1151,0.7059,0.8547,Wellness Package,"The session was fine, therapist was punctual.",2023-12-10
+1151,0.8824,0.6964,Wellness Package,"My therapist was amazing, very professional.",2024-02-02
+1151,0.9412,0.6499,Wellness Package,Incredible experience from booking to finish.,2024-03-15
+1151,0.8824,0.7071,Wellness Package,The aromatherapy oils they used were divine.,2024-02-06
+1152,0.2941,0.2598,Reiki Healing,Disappointing compared to my usual spa.,2023-09-02
+1152,0.1176,0.224,Reiki Healing,The therapist really listened to my needs.,2023-06-25
+1152,0.0,0.32,Reiki Healing,Expected more based on the description.,2023-09-07
+1152,0.1765,0.247,Reiki Healing,"It was okay, nothing special.",2023-08-24
+1152,0.1765,0.3496,Reiki Healing,Service was adequate but room was a bit cold.,2024-03-15
+1152,0.1176,0.2434,Float Tank Session,Disappointing compared to my usual spa.,2023-12-04
+1152,0.1176,0.3066,Reiki Healing,Booking was seamless and the session was perfect.,2024-02-17
+1153,0.4118,0.2841,Lymphatic Drainage,Left feeling like a completely new person.,2023-10-08
+1153,0.1765,0.1989,Lymphatic Drainage,The convenience of in-home service is unbeatable.,2024-03-09
+1153,0.1765,0.2805,Lymphatic Drainage,Service was adequate but room was a bit cold.,2023-08-02
+1153,0.4118,0.197,Lymphatic Drainage,Average experience overall.,2023-06-12
+1153,0.2941,0.3395,Lymphatic Drainage,Great value for a premium wellness service.,2023-12-25
+1153,0.4118,0.2201,Body Scrub & Wrap,"Wonderful therapist, very knowledgeable.",2023-09-09
+1153,0.2941,0.2023,Lymphatic Drainage,Felt a bit impersonal for an in-home service.,2024-02-25
+1153,0.3529,0.3106,Lymphatic Drainage,Highly recommend to anyone needing stress relief.,2024-03-11
+1153,0.2941,0.243,Body Scrub & Wrap,Expected more based on the description.,2024-01-14
+1154,0.2941,0.2792,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-11-11
+1154,0.2353,0.2298,Stretching & Mobility Session,Expected more based on the description.,2023-06-30
+1154,0.2353,0.2274,Body Scrub & Wrap,Expected more based on the description.,2023-07-04
+1154,0.1176,0.1973,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-06-22
+1155,0.1765,0.0999,Body Scrub & Wrap,"The session was fine, therapist was punctual.",2023-08-09
+1155,0.1176,0.1401,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2023-06-05
+1156,0.0588,0.1173,Float Tank Session,My skin has never looked better after the facial.,2023-08-07
+1156,0.0,0.2341,Float Tank Session,Too expensive for what you get.,2023-11-06
+1156,0.1765,0.2598,Float Tank Session,Would not book again at this price.,2023-12-04
+1156,0.0,0.1639,Reiki Healing,Booking was confusing and support was slow to respond.,2024-02-28
+1156,0.0,0.175,Float Tank Session,Great value for a premium wellness service.,2023-06-16
+1156,0.0588,0.1379,Meditation & Breathwork,Solid but didn't feel the wow factor.,2023-10-07
+1156,0.0,0.1877,Ayurvedic Treatment,"It was okay, nothing special.",2023-12-26
+1156,0.0588,0.2233,Float Tank Session,Average experience overall.,2023-07-17
+1157,0.0,0.2275,Float Tank Session,Would not book again at this price.,2023-12-12
+1157,0.1176,0.1493,Reiki Healing,The convenience of in-home service is unbeatable.,2023-10-22
+1157,0.2353,0.1103,Sports Massage,Such a calming and rejuvenating experience.,2023-11-29
+1157,0.1176,0.1621,Reiki Healing,"Wonderful therapist, very knowledgeable.",2024-02-21
+1157,0.1765,0.1943,Hot Stone Massage,The convenience of in-home service is unbeatable.,2024-01-11
+1157,0.0,0.1862,Reiki Healing,Decent service but I've had better.,2024-02-01
+1157,0.1176,0.2598,Cryotherapy,Great value for a premium wellness service.,2023-06-22
+1158,0.0,0.2598,Anti-Aging Facial,Incredible experience from booking to finish.,2023-08-12
+1158,0.2353,0.1449,Acne Treatment Facial,"Not bad for a first try, might come back.",2023-12-18
+1159,0.3529,0.4125,Infrared Sauna Session,Incredible experience from booking to finish.,2023-11-06
+1159,0.2941,0.2863,Infrared Sauna Session,A luxury experience without the spa markup.,2023-09-18
+1159,0.0,0.2998,Float Tank Session,"The session was fine, therapist was punctual.",2023-10-06
+1159,0.3529,0.4607,Infrared Sauna Session,"Five stars, no complaints at all.",2024-03-15
+1159,0.1176,0.311,Infrared Sauna Session,Felt a bit impersonal for an in-home service.,2023-12-23
+1161,0.7647,0.2598,Prenatal Massage,"It was okay, nothing special.",2023-12-23
+1161,0.8235,0.3206,Deep Tissue Massage,"Five stars, no complaints at all.",2023-10-20
+1161,0.1765,0.2202,Couples Massage,Average experience overall.,2023-07-16
+1161,0.7059,0.2214,Deep Tissue Massage,Perfect way to unwind after a long work week.,2023-09-17
+1161,0.7647,0.3482,Deep Tissue Massage,Highly recommend to anyone needing stress relief.,2023-09-12
+1161,0.8235,0.2914,Sports Massage,Solid but didn't feel the wow factor.,2023-09-03
+1161,0.7059,0.2623,Deep Tissue Massage,Not worth the premium price point.,2024-01-05
+1161,0.6471,0.239,Swedish Massage,"Felt so relaxed afterwards, slept like a baby.",2023-09-04
+1162,0.0,0.2794,Infrared Sauna Session,The therapist really listened to my needs.,2023-09-19
+1162,0.0,0.1973,Infrared Sauna Session,The therapist really listened to my needs.,2023-12-11
+1162,0.0,0.2481,Float Tank Session,"Not bad for a first try, might come back.",2023-11-08
+1162,0.1765,0.2423,Infrared Sauna Session,Such a calming and rejuvenating experience.,2023-11-10
+1162,0.0588,0.2472,Infrared Sauna Session,Solid but didn't feel the wow factor.,2024-03-02
+1163,0.5882,0.3378,Hot Stone Massage,"It was okay, nothing special.",2023-07-13
+1163,0.1765,0.3399,Prenatal Massage,Service was adequate but room was a bit cold.,2024-03-15
+1163,0.2941,0.2598,Prenatal Massage,Loved it! Will definitely book again.,2023-08-16
+1163,0.2353,0.4145,Prenatal Massage,My go-to for self-care. Consistently excellent.,2023-06-20
+1163,0.2353,0.4384,Swedish Massage,Expected more based on the description.,2024-02-22
+1164,0.2353,0.2111,Deep Tissue Massage,The therapist really listened to my needs.,2024-01-16
+1164,0.1765,0.2673,Sports Massage,Highly recommend to anyone needing stress relief.,2023-11-01
+1164,0.2941,0.2598,Prenatal Massage,Didn't feel much difference afterwards.,2023-07-16
+1164,0.2353,0.2813,Sports Massage,Disappointing compared to my usual spa.,2023-12-25
+1164,0.3529,0.1784,Sports Massage,"Felt so relaxed afterwards, slept like a baby.",2023-09-24
+1164,0.4118,0.2726,Sports Massage,"My therapist was amazing, very professional.",2023-08-14
+1164,0.1176,0.3115,Sports Massage,"The booking process was smooth, session was standard.",2024-01-01
+1164,0.4118,0.2901,Sports Massage,"My therapist was amazing, very professional.",2023-06-28
+1164,0.4118,0.258,Prenatal Massage,Therapist was late and seemed rushed.,2023-06-29
+1164,0.1765,0.2214,Sports Massage,"The session was fine, therapist was punctual.",2023-11-11
+1165,0.0,0.0692,Acne Treatment Facial,Solid but didn't feel the wow factor.,2023-08-18
+1165,0.0,0.0692,Classic Facial,A luxury experience without the spa markup.,2024-01-03
+1165,0.2353,0.0661,Acne Treatment Facial,The therapist really listened to my needs.,2024-03-15
+1166,0.1765,0.1518,Classic Facial,"My therapist was amazing, very professional.",2024-01-16
+1166,0.1176,0.2502,Acne Treatment Facial,A luxury experience without the spa markup.,2023-11-08
+1166,0.0,0.1507,Acne Treatment Facial,Average experience overall.,2023-10-10
+1166,0.1176,0.1617,Acne Treatment Facial,My go-to for self-care. Consistently excellent.,2024-01-04
+1166,0.1176,0.1625,Acne Treatment Facial,Would not book again at this price.,2023-12-06
+1166,0.1176,0.2111,Acne Treatment Facial,The therapist really listened to my needs.,2024-02-08
+1166,0.1765,0.2598,Classic Facial,Didn't feel much difference afterwards.,2024-03-09
+1166,0.0,0.2132,Acne Treatment Facial,Such a calming and rejuvenating experience.,2023-10-24
+1167,0.0,0.2051,Reiki Healing,The aromatherapy oils they used were divine.,2023-07-09
+1167,0.0588,0.2149,Reiki Healing,Good but not sure I'd pay full price again.,2023-06-30
+1167,0.2941,0.1558,Reiki Healing,"Wonderful therapist, very knowledgeable.",2024-01-08
+1167,0.0,0.1949,Reiki Healing,"Felt so relaxed afterwards, slept like a baby.",2023-08-29
+1167,0.0,0.2567,Float Tank Session,The convenience of in-home service is unbeatable.,2023-06-19
+1167,0.0588,0.2697,Cryotherapy,Therapist was late and seemed rushed.,2024-01-15
+1167,0.0,0.2545,Infrared Sauna Session,Solid but didn't feel the wow factor.,2024-02-01
+1168,0.3529,0.1371,Stretching & Mobility Session,"It was okay, nothing special.",2023-12-27
+1168,0.1765,0.1612,Stretching & Mobility Session,Met expectations but didn't exceed them.,2023-09-03
+1168,0.1176,0.2155,Reflexology,Solid but didn't feel the wow factor.,2023-08-07
+1169,0.0588,0.1128,Cupping Therapy,The therapist really listened to my needs.,2023-06-25
+1169,0.1765,0.1022,Reflexology,Felt a bit impersonal for an in-home service.,2023-08-24
+1169,0.1765,0.2598,Cupping Therapy,Booking was confusing and support was slow to respond.,2024-01-10
+1169,0.1176,0.0804,Cupping Therapy,Too expensive for what you get.,2023-09-27
+1169,0.0588,0.1054,Cupping Therapy,Not worth the premium price point.,2023-07-23
+1169,0.0,0.1236,Meditation & Breathwork,Would not book again at this price.,2024-02-21
+1169,0.0,0.0786,Cupping Therapy,Service was adequate but room was a bit cold.,2023-07-05
+1170,0.0,0.1252,Infrared Sauna Session,Didn't feel much difference afterwards.,2023-11-22
+1171,0.8235,0.7899,Aromatherapy Massage,I've tried several services and loved them all.,2023-09-10
+1171,0.5294,0.7597,Lymphatic Drainage,Booking was seamless and the session was perfect.,2023-06-01
+1171,0.5882,0.6037,Aromatherapy Massage,I've tried several services and loved them all.,2023-12-25
+1171,0.2941,0.5381,Aromatherapy Massage,The aromatherapy oils they used were divine.,2024-03-05
+1171,0.5294,0.8127,Couples Massage,Left feeling like a completely new person.,2023-06-25
+1171,0.5882,0.5442,Wellness Package,Left feeling like a completely new person.,2023-10-24
+1171,0.1765,0.7122,Couples Massage,Decent service but I've had better.,2023-08-31
+1172,0.2353,0.3123,Lymphatic Drainage,Loved it! Will definitely book again.,2024-02-04
+1172,0.2941,0.2189,Body Scrub & Wrap,The aromatherapy oils they used were divine.,2023-06-06
+1172,0.1765,0.3251,Lymphatic Drainage,"My therapist was amazing, very professional.",2024-02-24
+1172,0.0588,0.2308,Lymphatic Drainage,The aromatherapy oils they used were divine.,2023-10-26
+1172,0.3529,0.2324,Lymphatic Drainage,Met expectations but didn't exceed them.,2024-03-15
+1172,0.4118,0.3578,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-09-22
+1172,0.3529,0.3081,Sports Massage,Average experience overall.,2023-06-26
+1172,0.2941,0.3497,Body Scrub & Wrap,Good but not sure I'd pay full price again.,2023-07-15
+1173,0.0,0.1339,Float Tank Session,Left feeling like a completely new person.,2023-12-04
+1173,0.1176,0.1092,Infrared Sauna Session,Good but not sure I'd pay full price again.,2023-06-28
+1173,0.0,0.1537,Reiki Healing,Booking was seamless and the session was perfect.,2024-03-15
+1173,0.0588,0.1274,Reiki Healing,Perfect way to unwind after a long work week.,2023-10-04
+1173,0.0,0.1244,Reiki Healing,Solid but didn't feel the wow factor.,2023-07-16
+1173,0.2353,0.0721,Reiki Healing,"Not bad for a first try, might come back.",2024-03-15
+1173,0.0,0.1615,Reiki Healing,I've tried several services and loved them all.,2023-08-03
+1174,0.1765,0.2598,Stretching & Mobility Session,Left feeling like a completely new person.,2024-01-11
+1174,0.1765,0.4541,Stretching & Mobility Session,"Felt so relaxed afterwards, slept like a baby.",2023-11-15
+1174,0.2353,0.3494,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2023-10-12
+1174,0.2941,0.3657,Body Scrub & Wrap,The convenience of in-home service is unbeatable.,2024-01-31
+1174,0.4118,0.4166,Stretching & Mobility Session,Loved it! Will definitely book again.,2023-09-20
+1174,0.4118,0.3227,Reflexology,Service was adequate but room was a bit cold.,2023-11-24
+1174,0.1176,0.405,Stretching & Mobility Session,"It was okay, nothing special.",2023-06-25
+1174,0.4118,0.3632,Reflexology,"Felt so relaxed afterwards, slept like a baby.",2023-07-08
+1174,0.2941,0.3143,Stretching & Mobility Session,"Not bad for a first try, might come back.",2023-08-14
+1175,0.1176,0.2008,Infrared Sauna Session,Booking was seamless and the session was perfect.,2023-07-05
+1175,0.2353,0.1945,Float Tank Session,Average experience overall.,2024-01-12
+1176,0.3529,0.417,Cryotherapy,Expected more based on the description.,2023-10-07
+1176,0.1765,0.2598,Ayurvedic Treatment,Not worth the premium price point.,2023-07-04
+1176,0.4118,0.3554,Cryotherapy,Booking was seamless and the session was perfect.,2023-07-18
+1176,0.0588,0.2776,Ayurvedic Treatment,Too expensive for what you get.,2024-03-13
+1176,0.0588,0.2766,Meditation & Breathwork,Expected more based on the description.,2023-08-27
+1177,0.1176,0.2,Stretching & Mobility Session,Great value for a premium wellness service.,2023-10-15
+1177,0.0,0.1529,Body Scrub & Wrap,The aromatherapy oils they used were divine.,2023-08-08
+1177,0.0,0.1736,Reflexology,Service was adequate but room was a bit cold.,2024-03-15
+1177,0.1176,0.2412,Cupping Therapy,The pressure was too light even after I asked for more.,2023-12-06
+1177,0.1765,0.1521,Reflexology,The therapist really listened to my needs.,2023-09-25
+1177,0.0,0.1788,Reflexology,Solid but didn't feel the wow factor.,2023-08-12
+1178,0.4118,0.307,Deep Tissue Massage,"Wonderful therapist, very knowledgeable.",2023-10-29
+1178,0.4118,0.2674,Deep Tissue Massage,My go-to for self-care. Consistently excellent.,2024-01-09
+1178,0.2941,0.2598,Couples Massage,Loved it! Will definitely book again.,2024-03-02
+1178,0.1176,0.2372,Deep Tissue Massage,"The booking process was smooth, session was standard.",2023-08-21
+1178,0.3529,0.2598,Deep Tissue Massage,Decent service but I've had better.,2023-12-09
+1179,0.1765,0.2062,Reflexology,A luxury experience without the spa markup.,2023-07-05
+1179,0.4118,0.2088,Reflexology,Good but not sure I'd pay full price again.,2023-09-08
+1179,0.2353,0.1521,Reflexology,Average experience overall.,2023-09-19
+1179,0.2353,0.1389,Reflexology,Decent service but I've had better.,2023-11-26
+1179,0.1765,0.1725,Reflexology,"Not bad for a first try, might come back.",2023-11-20
+1179,0.3529,0.19,Reflexology,Felt a bit impersonal for an in-home service.,2024-01-01
+1180,0.3529,0.1912,Sports Massage,Best massage I've ever had. Worth every dollar.,2024-03-10
+1180,0.2941,0.2747,Sports Massage,I've tried several services and loved them all.,2023-11-13
+1180,0.1765,0.2598,Sports Massage,The convenience of in-home service is unbeatable.,2023-07-24
+1180,0.4118,0.2542,Sports Massage,Too expensive for what you get.,2024-01-08
+1180,0.4118,0.2953,Sports Massage,Met expectations but didn't exceed them.,2023-12-31
+1180,0.5294,0.2605,Sports Massage,Best massage I've ever had. Worth every dollar.,2023-12-13
+1180,0.5882,0.2488,Prenatal Massage,"The session was fine, therapist was punctual.",2024-02-01
+1181,0.1765,0.2299,Reflexology,Solid but didn't feel the wow factor.,2023-11-25
+1181,0.0,0.3038,Reflexology,"The booking process was smooth, session was standard.",2023-07-18
+1181,0.3529,0.3594,Body Scrub & Wrap,Highly recommend to anyone needing stress relief.,2023-11-22
+1181,0.1176,0.2329,Reflexology,The aromatherapy oils they used were divine.,2024-02-08
+1181,0.1765,0.3756,Reflexology,"My therapist was amazing, very professional.",2023-09-03
+1182,0.4706,0.3761,Classic Facial,My go-to for self-care. Consistently excellent.,2024-02-02
+1183,0.1176,0.1488,Stretching & Mobility Session,Best massage I've ever had. Worth every dollar.,2024-02-11
+1183,0.1176,0.2598,Stretching & Mobility Session,Such a calming and rejuvenating experience.,2024-03-15
+1183,0.0,0.1607,Stretching & Mobility Session,My skin has never looked better after the facial.,2023-08-21
+1183,0.1176,0.1898,Stretching & Mobility Session,"The session was fine, therapist was punctual.",2023-12-09
+1183,0.0588,0.1987,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2023-08-28
+1183,0.0588,0.2104,Reflexology,Would not book again at this price.,2023-09-01
+1183,0.2353,0.1934,Stretching & Mobility Session,Booking was seamless and the session was perfect.,2024-02-27
+1183,0.0588,0.2447,Body Scrub & Wrap,"It was okay, nothing special.",2023-10-06
+1183,0.0,0.1869,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2023-10-08
+1184,0.5882,0.8498,Prenatal Massage,Didn't feel much difference afterwards.,2023-08-08
+1185,0.1765,0.3395,Lymphatic Drainage,"The session was fine, therapist was punctual.",2023-11-04
+1185,0.6471,0.2319,Body Scrub & Wrap,My skin has never looked better after the facial.,2023-09-05
+1185,0.5882,0.3331,Body Scrub & Wrap,"My therapist was amazing, very professional.",2023-10-10
+1185,0.4706,0.2997,Body Scrub & Wrap,Left feeling like a completely new person.,2023-07-02
+1185,0.4706,0.3341,Body Scrub & Wrap,The aromatherapy oils they used were divine.,2023-09-14
+1185,0.7647,0.2302,Lymphatic Drainage,My go-to for self-care. Consistently excellent.,2023-09-21
+1185,0.5882,0.2598,Body Scrub & Wrap,The therapist really listened to my needs.,2024-03-15
+1186,0.0588,0.2551,Deep Tissue Massage,Didn't feel much difference afterwards.,2023-08-10
+1186,0.1765,0.3417,Swedish Massage,Would not book again at this price.,2023-09-14
+1186,0.2353,0.3569,Body Scrub & Wrap,"It was okay, nothing special.",2023-08-07
+1187,0.7059,0.4814,Hot Stone Massage,Left feeling like a completely new person.,2023-06-09
+1187,0.6471,0.3531,Hot Stone Massage,Perfect way to unwind after a long work week.,2023-11-26
+1187,0.7059,0.3558,Hot Stone Massage,Best massage I've ever had. Worth every dollar.,2023-06-20
+1187,0.7059,0.4555,Couples Massage,"Five stars, no complaints at all.",2023-12-02
+1188,0.1765,0.2129,Cryotherapy,Not worth the premium price point.,2023-07-12
+1188,0.2353,0.1383,Cupping Therapy,Disappointing compared to my usual spa.,2023-12-24
+1188,0.0,0.1902,Cupping Therapy,"The booking process was smooth, session was standard.",2024-03-15
+1188,0.1765,0.1826,Reiki Healing,Service was adequate but room was a bit cold.,2023-09-22
+1188,0.0,0.1209,Hot Stone Massage,Booking was seamless and the session was perfect.,2023-12-15
+1189,0.0,0.1744,Meditation & Breathwork,My go-to for self-care. Consistently excellent.,2023-08-04
+1189,0.0,0.2144,Sound Bath Therapy,Average experience overall.,2023-12-04
+1189,0.0,0.2208,Cupping Therapy,My skin has never looked better after the facial.,2023-11-28
+1189,0.0,0.1464,Sound Bath Therapy,Service was adequate but room was a bit cold.,2023-12-23
+1190,0.0588,0.1999,Infrared Sauna Session,Expected more based on the description.,2023-08-20
+1190,0.2941,0.2471,Reiki Healing,The aromatherapy oils they used were divine.,2023-10-07
+1190,0.2941,0.1941,Reiki Healing,"My therapist was amazing, very professional.",2023-07-28
+1190,0.0588,0.1836,Reiki Healing,The convenience of in-home service is unbeatable.,2024-03-05
+1190,0.0,0.3154,Infrared Sauna Session,Didn't feel much difference afterwards.,2024-03-15
+1190,0.2941,0.3183,Reiki Healing,Such a calming and rejuvenating experience.,2023-07-25
+1190,0.3529,0.2301,Infrared Sauna Session,"It was okay, nothing special.",2023-12-02
+1190,0.3529,0.278,Infrared Sauna Session,The convenience of in-home service is unbeatable.,2023-08-26
+1190,0.2353,0.2649,Reiki Healing,Solid but didn't feel the wow factor.,2023-12-25
+1190,0.3529,0.2886,Sound Bath Therapy,Average experience overall.,2023-07-04
+1191,0.1765,0.3391,Hydrating Facial,The aromatherapy oils they used were divine.,2023-11-27
+1191,0.2941,0.2923,Hydrating Facial,A luxury experience without the spa markup.,2023-09-11
+1191,0.2353,0.2896,Hydrating Facial,"The session was fine, therapist was punctual.",2024-03-15
+1191,0.2353,0.2285,Hydrating Facial,Best massage I've ever had. Worth every dollar.,2023-09-05
+1191,0.0588,0.2211,Classic Facial,Booking was confusing and support was slow to respond.,2023-12-21
+1191,0.0,0.2867,Hydrating Facial,Met expectations but didn't exceed them.,2023-07-11
+1191,0.0,0.2506,Hydrating Facial,Solid but didn't feel the wow factor.,2023-08-28
+1192,0.3529,0.3284,Hot Stone Massage,Booking was confusing and support was slow to respond.,2023-06-25
+1193,0.1176,0.1513,Hydrating Facial,"Not bad for a first try, might come back.",2024-01-15
+1193,0.1765,0.1774,Hydrating Facial,The pressure was too light even after I asked for more.,2023-09-02
+1193,0.1176,0.1591,Hydrating Facial,Booking was confusing and support was slow to respond.,2023-12-20
+1193,0.1765,0.203,Hydrating Facial,Met expectations but didn't exceed them.,2024-02-29
+1194,0.0588,0.3037,Cryotherapy,The aromatherapy oils they used were divine.,2023-11-02
+1194,0.1765,0.3318,Reiki Healing,"The session was fine, therapist was punctual.",2023-11-01
+1194,0.1765,0.2498,Reiki Healing,Solid but didn't feel the wow factor.,2023-11-28
+1194,0.1176,0.2376,Float Tank Session,Average experience overall.,2023-08-15
+1194,0.1765,0.3434,Infrared Sauna Session,"Wonderful therapist, very knowledgeable.",2023-10-09
+1194,0.2353,0.3113,Reiki Healing,Incredible experience from booking to finish.,2023-12-06
+1195,0.1765,0.2212,Reflexology,"Five stars, no complaints at all.",2023-10-12
+1195,0.2941,0.216,Reflexology,Best massage I've ever had. Worth every dollar.,2023-08-10
+1195,0.1765,0.2313,Reflexology,Good but not sure I'd pay full price again.,2023-12-16
+1195,0.3529,0.196,Sound Bath Therapy,Average experience overall.,2023-09-29
+1195,0.0,0.2596,Reflexology,The aromatherapy oils they used were divine.,2024-02-24
+1196,0.2941,0.2741,Sports Massage,My skin has never looked better after the facial.,2023-10-08
+1196,0.2353,0.2643,Swedish Massage,Best massage I've ever had. Worth every dollar.,2023-12-04
+1196,0.4118,0.4099,Sports Massage,Loved it! Will definitely book again.,2023-09-08
+1196,0.1765,0.3134,Sports Massage,"Five stars, no complaints at all.",2023-11-09
+1196,0.1176,0.2598,Sports Massage,A luxury experience without the spa markup.,2024-03-04
+1197,0.4118,0.156,Meditation & Breathwork,"Felt so relaxed afterwards, slept like a baby.",2023-08-10
+1197,0.0,0.1189,Meditation & Breathwork,Decent service but I've had better.,2023-10-13
+1197,0.0,0.2112,Meditation & Breathwork,Booking was confusing and support was slow to respond.,2023-08-08
+1197,0.0,0.194,Meditation & Breathwork,Left feeling like a completely new person.,2023-06-09
+1198,0.3529,0.2147,Stretching & Mobility Session,Best massage I've ever had. Worth every dollar.,2023-09-14
+1198,0.3529,0.2598,Acne Treatment Facial,"Five stars, no complaints at all.",2023-09-27
+1198,0.1176,0.1525,Stretching & Mobility Session,Perfect way to unwind after a long work week.,2023-11-16
+1199,0.1765,0.275,Reiki Healing,My go-to for self-care. Consistently excellent.,2023-12-31
+1199,0.1176,0.3644,Cupping Therapy,"The session was fine, therapist was punctual.",2023-06-12
+1200,0.0588,0.2598,Corporate Wellness Session,"The booking process was smooth, session was standard.",2024-01-14
+1200,0.3529,0.2221,Wellness Package,Such a calming and rejuvenating experience.,2023-12-29
+1201,0.0,0.2598,Acne Treatment Facial,"It was okay, nothing special.",2023-11-14
+1201,0.0588,0.2331,Classic Facial,"Not bad for a first try, might come back.",2023-10-13
+1201,0.1176,0.1561,Classic Facial,Average experience overall.,2023-12-06
+1201,0.0,0.2279,Classic Facial,The aromatherapy oils they used were divine.,2023-07-21
+1202,0.0,0.1042,Sound Bath Therapy,Decent service but I've had better.,2024-01-30
+1202,0.0588,0.2598,Reflexology,The pressure was too light even after I asked for more.,2024-03-09
+1202,0.0588,0.0822,Sound Bath Therapy,Booking was confusing and support was slow to respond.,2024-01-20
+1202,0.2353,0.1132,Sound Bath Therapy,Solid but didn't feel the wow factor.,2024-03-05
+1202,0.1765,0.0612,Sound Bath Therapy,Met expectations but didn't exceed them.,2023-06-18
+1202,0.0588,0.0673,Ayurvedic Treatment,Met expectations but didn't exceed them.,2024-01-15
+1202,0.3529,0.0615,Acne Treatment Facial,Decent service but I've had better.,2024-02-01
+1203,0.1176,0.2598,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2024-03-15
+1203,0.4706,0.39,Stretching & Mobility Session,Best massage I've ever had. Worth every dollar.,2023-07-12
+1203,0.3529,0.3306,Stretching & Mobility Session,The convenience of in-home service is unbeatable.,2024-01-15
+1203,0.1765,0.2703,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2023-12-25
+1203,0.1765,0.2753,Stretching & Mobility Session,Decent service but I've had better.,2024-03-06
+1203,0.1176,0.2932,Stretching & Mobility Session,The aromatherapy oils they used were divine.,2024-03-15
+1203,0.2941,0.2632,Stretching & Mobility Session,Such a calming and rejuvenating experience.,2024-03-11
+1203,0.2941,0.2366,Stretching & Mobility Session,Great value for a premium wellness service.,2023-09-16
+1203,0.4118,0.3895,Stretching & Mobility Session,The convenience of in-home service is unbeatable.,2024-02-13
+1203,0.2353,0.3696,Stretching & Mobility Session,Solid but didn't feel the wow factor.,2024-02-09
+1204,0.2941,0.3652,Corporate Wellness Session,The convenience of in-home service is unbeatable.,2024-03-15
+1204,0.2353,0.3514,Corporate Wellness Session,Service was adequate but room was a bit cold.,2023-10-05
+1204,0.2353,0.4743,Wellness Package,"Five stars, no complaints at all.",2024-02-10
+1204,0.2941,0.4641,Corporate Wellness Session,Loved it! Will definitely book again.,2023-06-11
+1204,0.1765,0.4802,Corporate Wellness Session,"Five stars, no complaints at all.",2023-10-29
+1205,0.1176,0.1757,Classic Facial,Therapist was late and seemed rushed.,2023-08-29
+1205,0.1176,0.1723,Acne Treatment Facial,I've tried several services and loved them all.,2024-01-06
+1205,0.2941,0.2598,Sound Bath Therapy,Loved it! Will definitely book again.,2024-03-10
+1205,0.0,0.1737,Classic Facial,Therapist was late and seemed rushed.,2023-12-14
+1205,0.0588,0.1898,Acne Treatment Facial,The therapist really listened to my needs.,2023-07-28
+1205,0.0,0.13,Stretching & Mobility Session,Average experience overall.,2023-09-13
+1205,0.1765,0.1667,Classic Facial,"Wonderful therapist, very knowledgeable.",2024-02-11
+1205,0.0,0.1141,Acne Treatment Facial,Left feeling like a completely new person.,2023-06-04
+1205,0.0588,0.1835,Classic Facial,Best massage I've ever had. Worth every dollar.,2024-01-01
+1206,0.1765,0.2507,Hydrating Facial,My go-to for self-care. Consistently excellent.,2024-02-10
+1206,0.0,0.2203,Hydrating Facial,Left feeling like a completely new person.,2023-12-24
+1206,0.0,0.1981,Hydrating Facial,My go-to for self-care. Consistently excellent.,2024-01-04
+1206,0.0,0.2598,Cryotherapy,Too expensive for what you get.,2024-02-06
+1207,0.1765,0.0842,Meditation & Breathwork,The therapist really listened to my needs.,2024-03-15
+1207,0.1765,0.1585,Infrared Sauna Session,"Not bad for a first try, might come back.",2023-12-16
+1207,0.0,0.1102,Meditation & Breathwork,The convenience of in-home service is unbeatable.,2023-11-15
+1207,0.0,0.169,Meditation & Breathwork,Would not book again at this price.,2023-06-27
+1207,0.0,0.132,Meditation & Breathwork,Booking was confusing and support was slow to respond.,2023-12-12
+1208,0.1765,0.3093,Swedish Massage,Loved it! Will definitely book again.,2023-08-15
+1208,0.3529,0.3318,Swedish Massage,"The booking process was smooth, session was standard.",2023-12-03
+1208,0.2353,0.3824,Swedish Massage,Would not book again at this price.,2023-08-23
+1208,0.2941,0.2412,Hot Stone Massage,Decent service but I've had better.,2023-10-23
+1208,0.2941,0.3171,Swedish Massage,Incredible experience from booking to finish.,2023-07-15
+1208,0.1765,0.3175,Couples Massage,Expected more based on the description.,2023-06-07
+1209,0.0,0.0208,Classic Facial,Such a calming and rejuvenating experience.,2024-01-17
+1209,0.0,0.0572,Classic Facial,"Not bad for a first try, might come back.",2023-06-10
+1210,0.2941,0.2598,Hot Stone Massage,Would not book again at this price.,2023-06-30
+1210,0.3529,0.201,Aromatherapy Massage,"Felt so relaxed afterwards, slept like a baby.",2023-11-18
+1210,0.2353,0.1977,Aromatherapy Massage,My skin has never looked better after the facial.,2023-11-08
+1210,0.4118,0.2116,Reflexology,"Five stars, no complaints at all.",2023-07-13
+1210,0.4706,0.2811,Sports Massage,"My therapist was amazing, very professional.",2024-03-15
+1210,0.4118,0.2571,Couples Massage,"Five stars, no complaints at all.",2023-10-05
+1210,0.0588,0.2026,Hot Stone Massage,Booking was confusing and support was slow to respond.,2024-01-24
+1211,0.1765,0.1514,Stretching & Mobility Session,Expected more based on the description.,2023-07-27
+1211,0.1176,0.1535,Meditation & Breathwork,Would not book again at this price.,2023-12-10
+1211,0.1176,0.1926,Lymphatic Drainage,Average experience overall.,2023-07-10
+1211,0.2941,0.1378,Float Tank Session,Service was adequate but room was a bit cold.,2023-10-05
+1211,0.3529,0.1635,Prenatal Massage,"The booking process was smooth, session was standard.",2023-12-15
+1211,0.2353,0.2187,Meditation & Breathwork,Good but not sure I'd pay full price again.,2023-09-26
+1211,0.1765,0.1386,Cupping Therapy,The therapist really listened to my needs.,2023-07-12
+1211,0.3529,0.2375,Meditation & Breathwork,The convenience of in-home service is unbeatable.,2023-06-19
+1211,0.1765,0.2598,Meditation & Breathwork,Good but not sure I'd pay full price again.,2024-02-01
+1211,0.0,0.1863,Sound Bath Therapy,Good but not sure I'd pay full price again.,2023-12-14
+1212,0.3529,0.2301,Anti-Aging Facial,Great value for a premium wellness service.,2023-09-07
+1212,0.1176,0.1574,Classic Facial,Loved it! Will definitely book again.,2023-10-07
+1212,0.3529,0.2598,Classic Facial,Not worth the premium price point.,2024-03-15
+1212,0.1765,0.2706,Anti-Aging Facial,Too expensive for what you get.,2023-12-31
+1212,0.3529,0.271,Anti-Aging Facial,Perfect way to unwind after a long work week.,2024-03-15
+1213,0.0,0.0948,Meditation & Breathwork,"It was okay, nothing special.",2023-09-11
+1213,0.1765,0.129,Float Tank Session,Would not book again at this price.,2023-06-27
+1213,0.0,0.1496,Meditation & Breathwork,Not worth the premium price point.,2023-11-14
+1213,0.0,0.167,Sound Bath Therapy,Good but not sure I'd pay full price again.,2024-03-15
+1213,0.1765,0.1447,Meditation & Breathwork,Highly recommend to anyone needing stress relief.,2023-07-08
+1213,0.1176,0.1769,Meditation & Breathwork,Not worth the premium price point.,2023-07-05
+1213,0.2353,0.1332,Sound Bath Therapy,Decent service but I've had better.,2023-11-14
+1213,0.0588,0.1769,Meditation & Breathwork,Such a calming and rejuvenating experience.,2023-12-21
+1213,0.0,0.0922,Cupping Therapy,Felt a bit impersonal for an in-home service.,2023-11-13
+1214,0.0,0.1306,Acne Treatment Facial,Met expectations but didn't exceed them.,2023-10-24
+1214,0.1765,0.1831,Sound Bath Therapy,Too expensive for what you get.,2023-09-16
+1214,0.1176,0.2065,Acne Treatment Facial,Average experience overall.,2024-02-07
+1214,0.0588,0.0948,Acne Treatment Facial,Service was adequate but room was a bit cold.,2023-11-26
+1214,0.0,0.1181,Acne Treatment Facial,"Felt so relaxed afterwards, slept like a baby.",2023-07-14
+1214,0.0,0.1726,Acne Treatment Facial,Would not book again at this price.,2023-06-03
+1214,0.0,0.1076,Acne Treatment Facial,Good but not sure I'd pay full price again.,2023-10-23
+1214,0.0,0.1649,Acne Treatment Facial,Didn't feel much difference afterwards.,2023-06-04
+1215,0.0,0.1243,Cupping Therapy,My skin has never looked better after the facial.,2023-12-28
+1215,0.0588,0.0951,Cupping Therapy,Good but not sure I'd pay full price again.,2023-06-04
+1215,0.0,0.1738,Float Tank Session,"Five stars, no complaints at all.",2023-11-15
+1216,0.0588,0.297,Corporate Wellness Session,Good but not sure I'd pay full price again.,2023-10-19
+1216,0.1765,0.232,Corporate Wellness Session,The therapist really listened to my needs.,2024-02-13
+1216,0.4706,0.1776,Corporate Wellness Session,Left feeling like a completely new person.,2023-11-27
+1216,0.3529,0.2112,Wellness Package,"It was okay, nothing special.",2023-06-22
+1216,0.2941,0.2233,Wellness Package,The aromatherapy oils they used were divine.,2024-01-13
+1216,0.3529,0.303,Aromatherapy Massage,"Wonderful therapist, very knowledgeable.",2023-06-13
+1216,0.2353,0.2598,Wellness Package,The aromatherapy oils they used were divine.,2023-07-27
+1216,0.1176,0.2929,Corporate Wellness Session,Felt a bit impersonal for an in-home service.,2024-02-14
+1217,0.1765,0.3847,Stretching & Mobility Session,Service was adequate but room was a bit cold.,2024-01-23
+1217,0.1765,0.3421,Stretching & Mobility Session,Perfect way to unwind after a long work week.,2023-08-05
+1217,0.2353,0.4259,Stretching & Mobility Session,Booking was confusing and support was slow to respond.,2024-01-12
+1217,0.0588,0.3049,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2023-08-30
+1217,0.1765,0.3668,Stretching & Mobility Session,I've tried several services and loved them all.,2023-11-13
+1217,0.1765,0.4025,Cupping Therapy,"Felt so relaxed afterwards, slept like a baby.",2024-02-07
+1217,0.1176,0.3584,Stretching & Mobility Session,"Not bad for a first try, might come back.",2024-01-25
+1218,0.2353,0.1851,Corporate Wellness Session,The aromatherapy oils they used were divine.,2023-11-10
+1218,0.2353,0.2166,Corporate Wellness Session,Expected more based on the description.,2023-06-02
+1218,0.2353,0.2703,Corporate Wellness Session,Met expectations but didn't exceed them.,2023-10-26
+1218,0.2353,0.2361,Wellness Package,Booking was seamless and the session was perfect.,2023-07-08
+1218,0.1765,0.2023,Corporate Wellness Session,Great value for a premium wellness service.,2024-01-12
+1218,0.2941,0.2846,Corporate Wellness Session,The therapist really listened to my needs.,2023-10-25
+1218,0.0,0.2516,Corporate Wellness Session,Would not book again at this price.,2023-11-29
+1218,0.1765,0.1511,Wellness Package,Loved it! Will definitely book again.,2023-12-20
+1219,0.3529,0.4178,Reflexology,Booking was seamless and the session was perfect.,2023-12-10
+1219,0.4706,0.538,Cupping Therapy,The therapist really listened to my needs.,2023-11-06
+1220,0.1765,0.2598,Hydrating Facial,Incredible experience from booking to finish.,2023-08-08
+1220,0.0,0.2614,Reiki Healing,Loved it! Will definitely book again.,2023-12-05
+1220,0.0,0.2784,Reiki Healing,"The booking process was smooth, session was standard.",2024-01-04
+1221,0.4118,0.2916,Swedish Massage,Incredible experience from booking to finish.,2023-10-22
+1221,0.1176,0.288,Swedish Massage,Felt a bit impersonal for an in-home service.,2024-02-14
+1221,0.3529,0.2957,Sports Massage,I've tried several services and loved them all.,2023-11-02
+1221,0.2353,0.4501,Sports Massage,Average experience overall.,2023-11-21
+1221,0.2353,0.2899,Prenatal Massage,Service was adequate but room was a bit cold.,2024-02-04
+1221,0.4118,0.389,Sports Massage,The convenience of in-home service is unbeatable.,2024-02-20
+1221,0.4118,0.4601,Sports Massage,"Wonderful therapist, very knowledgeable.",2023-07-07
+1222,0.0,0.1401,Ayurvedic Treatment,Didn't feel much difference afterwards.,2024-03-15
+1222,0.0588,0.1461,Float Tank Session,Highly recommend to anyone needing stress relief.,2024-01-06
+1222,0.1176,0.159,Cryotherapy,I've tried several services and loved them all.,2024-01-07
+1222,0.0,0.1546,Cryotherapy,The pressure was too light even after I asked for more.,2024-03-15
+1222,0.0,0.1566,Cryotherapy,The pressure was too light even after I asked for more.,2023-06-25
+1223,0.4706,0.2598,Body Scrub & Wrap,"Five stars, no complaints at all.",2023-08-21
+1223,0.2941,0.294,Body Scrub & Wrap,Disappointing compared to my usual spa.,2023-08-04
+1223,0.4118,0.2598,Lymphatic Drainage,Decent service but I've had better.,2024-02-06
+1223,0.3529,0.3126,Reflexology,"It was okay, nothing special.",2024-02-14
+1223,0.2941,0.2755,Body Scrub & Wrap,Didn't feel much difference afterwards.,2024-01-02
+1223,0.2941,0.1895,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-07-05
+1223,0.2353,0.2654,Stretching & Mobility Session,Left feeling like a completely new person.,2023-12-24
+1224,0.0,0.1604,Meditation & Breathwork,The pressure was too light even after I asked for more.,2023-08-14
+1224,0.0,0.2598,Ayurvedic Treatment,Didn't feel much difference afterwards.,2024-03-15
+1224,0.1765,0.2354,Meditation & Breathwork,Disappointing compared to my usual spa.,2023-11-23
+1224,0.0,0.2048,Meditation & Breathwork,"Not bad for a first try, might come back.",2023-11-11
+1224,0.0588,0.1451,Meditation & Breathwork,Disappointing compared to my usual spa.,2023-06-01
+1224,0.1176,0.1808,Reiki Healing,Service was adequate but room was a bit cold.,2023-08-19
+1224,0.0,0.1749,Sound Bath Therapy,Good but not sure I'd pay full price again.,2023-08-04
+1224,0.0,0.1345,Sound Bath Therapy,Met expectations but didn't exceed them.,2023-09-17
+1224,0.0,0.1461,Ayurvedic Treatment,Expected more based on the description.,2023-11-28
+1225,0.2353,0.1261,Cupping Therapy,Good but not sure I'd pay full price again.,2024-03-15
+1225,0.4706,0.111,Sound Bath Therapy,"The booking process was smooth, session was standard.",2023-09-11
+1226,0.1176,0.053,Acne Treatment Facial,Disappointing compared to my usual spa.,2023-07-19
+1227,0.0588,0.217,Classic Facial,The pressure was too light even after I asked for more.,2023-06-02
+1227,0.0588,0.1412,Acne Treatment Facial,Decent service but I've had better.,2023-10-22
+1227,0.0588,0.1859,Acne Treatment Facial,Therapist was late and seemed rushed.,2023-06-29
+1227,0.1765,0.186,Acne Treatment Facial,Felt a bit impersonal for an in-home service.,2023-11-18
+1227,0.0588,0.1501,Infrared Sauna Session,Not worth the premium price point.,2023-09-08
+1227,0.1176,0.2598,Acne Treatment Facial,"Wonderful therapist, very knowledgeable.",2023-08-01
+1227,0.1176,0.1685,Classic Facial,I've tried several services and loved them all.,2023-11-17
+1227,0.1765,0.1308,Classic Facial,Booking was seamless and the session was perfect.,2023-11-19
+1227,0.0,0.2449,Acne Treatment Facial,Booking was confusing and support was slow to respond.,2023-08-14
+1228,0.2353,0.2252,Lymphatic Drainage,Would not book again at this price.,2023-07-28
+1228,0.1765,0.2235,Body Scrub & Wrap,Booking was seamless and the session was perfect.,2024-03-15
+1228,0.1176,0.2961,Body Scrub & Wrap,"The booking process was smooth, session was standard.",2023-06-08
+1228,0.2941,0.3348,Body Scrub & Wrap,My go-to for self-care. Consistently excellent.,2024-03-15
+1228,0.2353,0.2401,Body Scrub & Wrap,Felt a bit impersonal for an in-home service.,2023-12-21
+1229,0.4118,0.2309,Hot Stone Massage,"It was okay, nothing special.",2023-06-25
+1229,0.2941,0.2598,Hot Stone Massage,"Wonderful therapist, very knowledgeable.",2024-02-01
+1229,0.4706,0.1863,Hot Stone Massage,Expected more based on the description.,2023-08-03
+1229,0.2941,0.2911,Aromatherapy Massage,My go-to for self-care. Consistently excellent.,2023-09-18
+1229,0.1765,0.2598,Hot Stone Massage,Booking was confusing and support was slow to respond.,2023-09-14
+1229,0.2941,0.2881,Hot Stone Massage,Booking was seamless and the session was perfect.,2023-11-09
+1229,0.4706,0.277,Couples Massage,Good but not sure I'd pay full price again.,2023-08-10
+1230,0.2353,0.2494,Corporate Wellness Session,Met expectations but didn't exceed them.,2023-12-21
+1230,0.3529,0.2527,Corporate Wellness Session,Great value for a premium wellness service.,2023-10-24
+1230,0.2941,0.2098,Corporate Wellness Session,Booking was seamless and the session was perfect.,2023-09-12
+1230,0.2353,0.2421,Wellness Package,Disappointing compared to my usual spa.,2023-06-30
+1230,0.2941,0.268,Wellness Package,"The booking process was smooth, session was standard.",2023-12-28
+1230,0.0588,0.188,Wellness Package,Expected more based on the description.,2023-07-10
+1230,0.0,0.3073,Wellness Package,Good but not sure I'd pay full price again.,2023-12-05
+1230,0.3529,0.3021,Corporate Wellness Session,The pressure was too light even after I asked for more.,2023-06-16
+1230,0.1176,0.3173,Corporate Wellness Session,"Felt so relaxed afterwards, slept like a baby.",2023-06-26
+1231,0.0,0.1584,Meditation & Breathwork,Great value for a premium wellness service.,2023-12-22
+1231,0.0,0.1669,Meditation & Breathwork,Such a calming and rejuvenating experience.,2023-10-12
+1232,0.0588,0.4964,Swedish Massage,A luxury experience without the spa markup.,2024-02-28
+1232,0.4706,0.4531,Swedish Massage,My skin has never looked better after the facial.,2023-10-29
+1232,0.6471,0.4354,Swedish Massage,My go-to for self-care. Consistently excellent.,2023-09-12
+1232,0.2941,0.3524,Prenatal Massage,Left feeling like a completely new person.,2023-11-30
+1232,0.6471,0.3806,Swedish Massage,The pressure was too light even after I asked for more.,2023-08-18
+1232,0.3529,0.2598,Prenatal Massage,Disappointing compared to my usual spa.,2024-02-02
+1232,0.3529,0.3956,Swedish Massage,Booking was seamless and the session was perfect.,2023-12-27
+1232,0.4118,0.5536,Deep Tissue Massage,The aromatherapy oils they used were divine.,2023-10-17
+1232,0.2353,0.3966,Swedish Massage,Great value for a premium wellness service.,2023-10-07
+1233,0.1765,0.3812,Couples Massage,Best massage I've ever had. Worth every dollar.,2023-11-21
+1233,0.1765,0.4951,Aromatherapy Massage,"Felt so relaxed afterwards, slept like a baby.",2023-10-21
+1233,0.1176,0.3989,Aromatherapy Massage,Left feeling like a completely new person.,2024-01-01
+1233,0.1765,0.5288,Hot Stone Massage,Solid but didn't feel the wow factor.,2023-07-01
+1233,0.2353,0.4906,Aromatherapy Massage,Service was adequate but room was a bit cold.,2024-02-11
+1233,0.2353,0.2598,Aromatherapy Massage,A luxury experience without the spa markup.,2023-08-26
+1234,0.2941,0.3449,Sound Bath Therapy,Loved it! Will definitely book again.,2023-09-07
+1234,0.2353,0.2824,Infrared Sauna Session,Highly recommend to anyone needing stress relief.,2023-09-02
+1234,0.1765,0.2551,Infrared Sauna Session,Loved it! Will definitely book again.,2023-09-23
+1235,0.4706,0.3559,Lymphatic Drainage,Perfect way to unwind after a long work week.,2023-09-29
+1235,0.4118,0.4082,Body Scrub & Wrap,Incredible experience from booking to finish.,2023-11-16
+1235,0.2941,0.2872,Body Scrub & Wrap,Expected more based on the description.,2023-06-13
+1235,0.4706,0.2997,Lymphatic Drainage,"The booking process was smooth, session was standard.",2023-07-18
+1236,0.0588,0.2375,Float Tank Session,"It was okay, nothing special.",2023-08-08
+1236,0.0,0.2187,Ayurvedic Treatment,Left feeling like a completely new person.,2024-03-15
+1236,0.2941,0.278,Float Tank Session,"My therapist was amazing, very professional.",2023-06-16
+1236,0.0588,0.1661,Reiki Healing,Service was adequate but room was a bit cold.,2023-12-22
+1236,0.0,0.2761,Float Tank Session,Best massage I've ever had. Worth every dollar.,2023-11-19
+1237,0.1176,0.181,Hydrating Facial,Loved it! Will definitely book again.,2024-03-15
+1237,0.0,0.1928,Hydrating Facial,The aromatherapy oils they used were divine.,2023-06-16
+1237,0.1765,0.1805,Hydrating Facial,Felt a bit impersonal for an in-home service.,2023-10-31
+1237,0.0,0.1157,Hydrating Facial,Booking was seamless and the session was perfect.,2024-03-05
+1237,0.0588,0.1525,Hydrating Facial,Decent service but I've had better.,2024-03-02
+1237,0.1176,0.1606,Classic Facial,I've tried several services and loved them all.,2023-11-28
+1237,0.0,0.1501,Hydrating Facial,Disappointing compared to my usual spa.,2024-01-24
+1237,0.0588,0.161,Hydrating Facial,Not worth the premium price point.,2023-06-19
+1238,0.0588,0.2021,Hydrating Facial,"Not bad for a first try, might come back.",2023-12-19
+1238,0.0588,0.2305,Hydrating Facial,Service was adequate but room was a bit cold.,2024-02-08
+1238,0.0,0.1876,Hydrating Facial,"The session was fine, therapist was punctual.",2023-08-19
+1238,0.0,0.2195,Hydrating Facial,Met expectations but didn't exceed them.,2023-06-12
+1240,0.1176,0.2442,Sound Bath Therapy,Didn't feel much difference afterwards.,2023-09-11
+1240,0.0,0.1979,Meditation & Breathwork,Service was adequate but room was a bit cold.,2024-02-12
+1240,0.1765,0.2843,Meditation & Breathwork,Disappointing compared to my usual spa.,2024-01-23
+1240,0.1176,0.1758,Meditation & Breathwork,"The session was fine, therapist was punctual.",2024-03-11
+1240,0.2941,0.1677,Float Tank Session,Service was adequate but room was a bit cold.,2024-02-28
+1240,0.1176,0.2236,Cupping Therapy,The convenience of in-home service is unbeatable.,2023-06-24
+1240,0.1176,0.284,Meditation & Breathwork,Too expensive for what you get.,2023-06-25
+1240,0.1176,0.1955,Meditation & Breathwork,Not worth the premium price point.,2024-01-13
+1240,0.2353,0.2905,Cupping Therapy,Service was adequate but room was a bit cold.,2023-11-29
+1240,0.2353,0.2454,Meditation & Breathwork,Best massage I've ever had. Worth every dollar.,2023-09-08
+1240,0.2353,0.2533,Meditation & Breathwork,Good but not sure I'd pay full price again.,2023-06-15
+1241,0.1765,0.156,Classic Facial,The therapist really listened to my needs.,2024-01-30
+1241,0.0,0.1845,Acne Treatment Facial,Didn't feel much difference afterwards.,2023-11-13
+1242,0.1765,0.4388,Body Scrub & Wrap,The convenience of in-home service is unbeatable.,2024-02-29
+1242,0.2941,0.2823,Sports Massage,"Felt so relaxed afterwards, slept like a baby.",2023-07-20
+1242,0.3529,0.2553,Body Scrub & Wrap,Booking was seamless and the session was perfect.,2023-11-28
+1242,0.1765,0.3895,Body Scrub & Wrap,Good but not sure I'd pay full price again.,2023-08-14
+1242,0.3529,0.2562,Lymphatic Drainage,Therapist was late and seemed rushed.,2023-12-28
+1242,0.3529,0.3781,Body Scrub & Wrap,Good but not sure I'd pay full price again.,2023-10-27
+1242,0.1176,0.2798,Lymphatic Drainage,I've tried several services and loved them all.,2023-10-19
+1242,0.1765,0.421,Body Scrub & Wrap,Expected more based on the description.,2023-06-09
+1243,0.0,0.2598,Reiki Healing,Average experience overall.,2023-07-13
+1244,0.0,0.1592,Float Tank Session,"The booking process was smooth, session was standard.",2023-10-13
+1244,0.1765,0.1327,Float Tank Session,The convenience of in-home service is unbeatable.,2023-10-20
+1245,0.0,0.1195,Float Tank Session,Great value for a premium wellness service.,2024-03-06
+1245,0.0,0.2227,Meditation & Breathwork,Highly recommend to anyone needing stress relief.,2024-02-29
+1246,0.5294,0.2205,Stretching & Mobility Session,My skin has never looked better after the facial.,2023-07-12
+1246,0.3529,0.1835,Stretching & Mobility Session,I've tried several services and loved them all.,2023-12-27
+1246,0.5294,0.1915,Stretching & Mobility Session,Service was adequate but room was a bit cold.,2023-09-26
+1246,0.5882,0.1644,Stretching & Mobility Session,Booking was seamless and the session was perfect.,2023-09-08
+1246,0.4706,0.2268,Reflexology,"The session was fine, therapist was punctual.",2024-03-08
+1246,0.5294,0.1684,Stretching & Mobility Session,"My therapist was amazing, very professional.",2023-08-31
+1246,0.5294,0.2611,Lymphatic Drainage,Perfect way to unwind after a long work week.,2023-07-23
+1246,0.5882,0.1641,Stretching & Mobility Session,Good but not sure I'd pay full price again.,2023-11-03
+1246,0.2941,0.2011,Stretching & Mobility Session,Great value for a premium wellness service.,2024-02-18
+1247,0.1765,0.2197,Wellness Package,Not worth the premium price point.,2023-09-23
+1247,0.1765,0.1351,Corporate Wellness Session,"The booking process was smooth, session was standard.",2023-07-09
+1248,0.2353,0.0846,Float Tank Session,Highly recommend to anyone needing stress relief.,2023-12-23
+1248,0.1765,0.0558,Float Tank Session,Booking was confusing and support was slow to respond.,2024-03-12
+1248,0.0,0.082,Float Tank Session,"The booking process was smooth, session was standard.",2024-02-13
+1248,0.0,0.0416,Float Tank Session,Incredible experience from booking to finish.,2024-02-17
+1249,0.1765,0.1167,Classic Facial,The pressure was too light even after I asked for more.,2024-01-12
+1249,0.0,0.1196,Classic Facial,"Not bad for a first try, might come back.",2023-12-17
+1250,0.0588,0.1565,Reiki Healing,"My therapist was amazing, very professional.",2024-03-15
+1250,0.0,0.1454,Reiki Healing,Great value for a premium wellness service.,2023-10-15
+1250,0.0588,0.1108,Reiki Healing,Solid but didn't feel the wow factor.,2024-01-28
+1250,0.1176,0.2036,Reiki Healing,Solid but didn't feel the wow factor.,2024-03-07
+1250,0.0,0.1281,Float Tank Session,"It was okay, nothing special.",2023-12-07
+1250,0.0,0.104,Infrared Sauna Session,Great value for a premium wellness service.,2023-10-17
+1250,0.1765,0.1751,Reiki Healing,Left feeling like a completely new person.,2024-01-21
+1250,0.0588,0.1668,Reiki Healing,Left feeling like a completely new person.,2024-01-05
+1250,0.0,0.096,Reiki Healing,"Not bad for a first try, might come back.",2023-07-04
+1250,0.0,0.2598,Reiki Healing,Didn't feel much difference afterwards.,2023-11-22
+1250,0.1765,0.1499,Infrared Sauna Session,Highly recommend to anyone needing stress relief.,2024-01-07

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blyss Assistant</title>
+  <style>
+    :root {
+      --bg: #fcfcfa;
+      --text: #1e252b;
+      --muted: #687680;
+      --line: #dfe6eb;
+      --accent: #1f7a6f;
+      --accent-2: #13574f;
+      --soft: #f3f6f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 20px auto 32px;
+      padding: 0 16px;
+    }
+    .top {
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: 1.5rem;
+      margin: 0;
+      letter-spacing: .2px;
+      font-weight: 600;
+    }
+    .sub {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .resource-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .link-btn {
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .link-btn:hover { background: var(--soft); }
+    .section {
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section h2 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    label {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: block;
+      margin: 8px 0 5px;
+    }
+    input, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font: inherit;
+      background: #fff;
+    }
+    textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+    .btn {
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font: inherit;
+      font-weight: 600;
+      border-radius: 8px;
+      padding: 9px 12px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-2); }
+    .services {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .service {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 0.95rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .chat-log {
+      margin-top: 10px;
+      min-height: 110px;
+    }
+    .msg {
+      margin: 7px 0;
+      line-height: 1.4;
+      font-size: 0.95rem;
+    }
+    .me { color: #1e3f54; }
+    .bot { color: #273840; }
+    .chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .chip {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .chip:hover { background: var(--soft); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    .error { color: #a33636; margin-top: 8px; font-size: 0.9rem; }
+    @media (max-width: 840px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1>Blyss Assistant</h1>
+        <p class="sub">Recommendations + booking support</p>
+      </div>
+      <nav class="resource-links">
+        <a class="link-btn" href="/view/readme" target="_blank" rel="noopener">Readme</a>
+        <a class="link-btn" href="/view/cleaned-data" target="_blank" rel="noopener">Cleaned Data</a>
+        <a class="link-btn" href="/resources/customer-analysis" target="_blank" rel="noopener">Customer Analysis PDF</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2>Recommendations</h2>
+      <div class="grid">
+        <div>
+          <label for="customerId">Customer ID</label>
+          <input id="customerId" type="number" value="1001" />
+        </div>
+        <div>
+          <label for="topN">Top Results</label>
+          <input id="topN" type="number" min="1" max="10" value="5" />
+        </div>
+      </div>
+      <button class="btn" id="recommendBtn" type="button">Get Recommendations</button>
+      <div id="recommendError" class="error"></div>
+      <div id="recommendBody" class="muted" style="margin-top:10px;">No recommendations yet.</div>
+    </section>
+
+    <section class="section" style="border-bottom:none;">
+      <h2>Chat</h2>
+      <div class="grid">
+        <div>
+          <label for="sessionId">Session ID</label>
+          <input id="sessionId" type="text" value="web-user-1" />
+        </div>
+        <div>
+          <label for="resetToggle">Reset Session</label>
+          <input id="resetToggle" type="checkbox" />
+        </div>
+      </div>
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Can I reschedule my booking?"></textarea>
+      <button class="btn" id="chatBtn" type="button">Send</button>
+      <div id="chatError" class="error"></div>
+      <div id="chatLog" class="chat-log"></div>
+      <div id="chatMeta" class="muted"></div>
+      <div id="chatServicePicker" class="chips"></div>
+    </section>
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+
+    async function postJSON(url, payload) {
+      const response = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data?.detail || "Request failed");
+      return data;
+    }
+
+    function relevance(value) {
+      if (value === null || value === undefined || Number.isNaN(value)) return "N/A";
+      return Number(value).toFixed(3);
+    }
+
+    function clearErrors() {
+      $("recommendError").textContent = "";
+      $("chatError").textContent = "";
+    }
+
+    function shouldShowServicePicker(botText) {
+      const t = (botText || "").toLowerCase();
+      return t.includes("which service would you like") || t.includes("specify a service");
+    }
+
+    function renderRecommendations(data) {
+      const recs = data.recommended_services || [];
+      if (!recs.length) {
+        $("recommendBody").innerHTML = '<span class="muted">No recommendations found.</span>';
+        return;
+      }
+      const html = recs.map((r, i) => `
+        <div class="service">
+          <div>
+            <div>${i + 1}. ${r.service || "Unknown"}</div>
+            <div class="meta">Tier: ${r.tier || "N/A"} | Category: ${r.category || "N/A"}</div>
+          </div>
+          <div class="meta">Relevance ${relevance(r.score)}</div>
+        </div>
+      `).join("");
+      $("recommendBody").innerHTML = `<div class="services">${html}</div>`;
+    }
+
+    function addMessage(text, who) {
+      const log = $("chatLog");
+      const el = document.createElement("div");
+      el.className = `msg ${who}`;
+      el.textContent = `${who === "me" ? "You" : "AI"}: ${text}`;
+      log.appendChild(el);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function renderMeta(data) {
+      const parts = [];
+      if (data.active_intent) parts.push(`Intent: ${data.active_intent}`);
+      if (data.awaiting_confirmation) parts.push("Awaiting confirmation");
+      if (Array.isArray(data.missing_slots) && data.missing_slots.length) {
+        parts.push(`Missing: ${data.missing_slots.join(", ")}`);
+      }
+      $("chatMeta").textContent = parts.join(" | ");
+    }
+
+    function renderServicePicker(services) {
+      const box = $("chatServicePicker");
+      if (!services?.length) {
+        box.innerHTML = "";
+        return;
+      }
+      box.innerHTML = services.map((s) => `<button class="chip" data-service="${s}" type="button">${s}</button>`).join("");
+      box.querySelectorAll(".chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          $("message").value = btn.dataset.service || "";
+          $("chatBtn").click();
+        });
+      });
+    }
+
+    $("recommendBtn").addEventListener("click", async () => {
+      clearErrors();
+      try {
+        const payload = { customer_id: Number($("customerId").value), top_n: Number($("topN").value) };
+        const data = await postJSON("/recommend", payload);
+        renderRecommendations(data);
+      } catch (err) {
+        $("recommendError").textContent = err.message;
+      }
+    });
+
+    $("chatBtn").addEventListener("click", async () => {
+      clearErrors();
+      const message = $("message").value.trim();
+      if (!message) {
+        $("chatError").textContent = "Please enter a message.";
+        return;
+      }
+      addMessage(message, "me");
+      $("message").value = "";
+
+      try {
+        const payload = {
+          message,
+          session_id: $("sessionId").value.trim() || "default",
+          reset: $("resetToggle").checked,
+        };
+        const data = await postJSON("/chatbot", payload);
+        const botText = data.response || "I could not generate a response.";
+        addMessage(botText, "bot");
+        renderMeta(data);
+        if (shouldShowServicePicker(botText)) renderServicePicker(data.service_options || []);
+        else renderServicePicker([]);
+        $("resetToggle").checked = false;
+      } catch (err) {
+        $("chatError").textContent = err.message;
+      }
+    });
+
+  </script>
+</body>
+</html>

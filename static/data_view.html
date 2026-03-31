@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cleaned Data Viewer</title>
+  <style>
+    :root { --bg:#fbfcfd; --text:#1f2a34; --muted:#667684; --line:#dde5ec; --soft:#f6f9fb; }
+    body { margin:0; font-family:"Avenir Next","Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width: 1200px; margin: 22px auto; padding: 0 16px 28px; }
+    .top { border-bottom:1px solid var(--line); margin-bottom:14px; padding-bottom:10px; }
+    h1 { margin:0; font-size:1.35rem; }
+    .sub { margin:4px 0 0; color:var(--muted); font-size:.9rem; }
+    .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:10px; background:#fff; }
+    table { border-collapse: collapse; min-width: 980px; width:100%; }
+    th, td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; font-size:.86rem; vertical-align: top; }
+    th { background:var(--soft); position: sticky; top: 0; }
+    .meta { margin: 10px 0; color:var(--muted); font-size:.9rem; }
+    .err { color:#a33636; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <h1>Cleaned Data</h1>
+      <p class="sub">Preview from <code>/resources/cleaned-data</code></p>
+    </div>
+    <div id="meta" class="meta">Loading...</div>
+    <div class="table-wrap"><table id="table"></table></div>
+  </div>
+
+  <script>
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let current = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+
+        if (ch === '"') {
+          if (inQuotes && next === '"') {
+            current += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+          continue;
+        }
+
+        if (ch === "," && !inQuotes) {
+          row.push(current);
+          current = "";
+          continue;
+        }
+
+        if ((ch === "\n" || ch === "\r") && !inQuotes) {
+          if (ch === "\r" && next === "\n") i++;
+          row.push(current);
+          if (row.length > 1 || row[0] !== "") rows.push(row);
+          row = [];
+          current = "";
+          continue;
+        }
+
+        current += ch;
+      }
+      if (current.length || row.length) {
+        row.push(current);
+        rows.push(row);
+      }
+      return rows;
+    }
+
+    function esc(text) {
+      return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+    }
+
+    async function loadData() {
+      const table = document.getElementById("table");
+      const meta = document.getElementById("meta");
+      try {
+        const text = await fetch("/resources/cleaned-data").then((r) => r.text());
+        const rows = parseCSV(text);
+        if (!rows.length) {
+          meta.textContent = "No data available.";
+          return;
+        }
+
+        const header = rows[0];
+        const bodyRows = rows.slice(1);
+        const maxRows = 500;
+        const preview = bodyRows.slice(0, maxRows);
+
+        const thead = `<thead><tr>${header.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>`;
+        const tbody = `<tbody>${preview.map((r) => `<tr>${header.map((_, i) => `<td>${esc((r[i] ?? ""))}</td>`).join("")}</tr>`).join("")}</tbody>`;
+        table.innerHTML = thead + tbody;
+        meta.textContent = `Showing ${preview.length} of ${bodyRows.length} rows.`;
+      } catch {
+        meta.innerHTML = '<span class="err">Unable to load CSV data.</span>';
+      }
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
